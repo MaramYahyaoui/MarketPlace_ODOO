@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+  <record id="carrier_1" model="delivery.carrier">
+    <field name="name">Aramex Tunisie</field>
+    <field name="delivery_type">fixed</field>
+    <field name="fixed_price">7.0</field>
+    <field name="product_id" ref="delivery.product_product_delivery"/>
+    <field name="is_published" eval="True"/>
+  </record>
+  <record id="carrier_2" model="delivery.carrier">
+    <field name="name">First Delivery</field>
+    <field name="delivery_type">fixed</field>
+    <field name="fixed_price">8.0</field>
+    <field name="product_id" ref="delivery.product_product_delivery"/>
+    <field name="is_published" eval="True"/>
+  </record>
+  <record id="carrier_3" model="delivery.carrier">
+    <field name="name">La Poste Tunisienne</field>
+    <field name="delivery_type">fixed</field>
+    <field name="fixed_price">5.0</field>
+    <field name="product_id" ref="delivery.product_product_delivery"/>
+    <field name="is_published" eval="True"/>
+  </record>
+  <record id="carrier_4" model="delivery.carrier">
+    <field name="name">Retrait en magasin</field>
+    <field name="delivery_type">fixed</field>
+    <field name="fixed_price">0.0</field>
+    <field name="product_id" ref="delivery.product_product_delivery"/>
+    <field name="is_published" eval="True"/>
+  </record>
+</odoo>

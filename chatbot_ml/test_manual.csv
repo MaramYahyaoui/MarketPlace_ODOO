@@ -1,0 +1,179 @@
+﻿message,intent
+Salut je voudrais de l'aide,greeting
+Hello bonsoir,greeting
+أهلا وسهلا بكم,greeting
+"Bonjour, j'ai une question",greeting
+عسلامة وينكم,greeting
+aslema 3alikom,greeting
+Bonsoir à toute l'équipe,greeting
+السلام عليكم جميعا,greeting
+marhba bikom,greeting
+"Salut, tout va bien ?",greeting
+مساء النور,greeting
+ahla 3aslema,greeting
+Merci pour tout,thanks
+شكرا لك على وقتك,thanks
+"Parfait, merci beaucoup",thanks
+يعيشك على المعلومة,thanks
+"Merci, c'est très clair",thanks
+barakallah fik 3al mosa3da,thanks
+شكرا جزيلا لكم,thanks
+ya3tik essa7a barcha,thanks
+"Top, merci",thanks
+يعطيكم الصحة,thanks
+Merci d'avoir répondu,thanks
+mersi 3al ma3louma,thanks
+A très bientôt,bye
+Au revoir et bonne soirée,bye
+بالسلامة وشكرا,bye
+"Bonne journée, au revoir",bye
+في أمان الله,bye
+besslema nchoufkom,bye
+à la prochaine fois,bye
+إلى اللقاء قريبا,bye
+"Je m'en vais, bye",bye
+bslema nchoufek 9rib,bye
+Livraison sous combien de jours ?,delivery
+Vous expédiez à Monastir ?,delivery
+شحال يوصل الكولي,delivery
+توصيل لمدنين ممكن,delivery
+Combien je paie pour être livré à Bizerte ?,delivery
+Est-ce que la livraison est offerte ?,delivery
+Quels sont vos délais d'envoi ?,delivery
+هل التوصيل مجاني للطلبيات الكبيرة,delivery
+كم يوم يستغرق الشحن إلى القيروان,delivery
+توصلو لتطاوين,delivery
+9adech el tawsil lel kairouan,delivery
+twasslou lel mahdia wala le,delivery
+livraison fama lel kef ?,delivery
+Vous avez un service de retrait ?,delivery
+Je serai livré quand ?,delivery
+وقتاش يتوصل الطلب,delivery
+Est-ce que je peux régler avec ma carte ?,payment
+Paiement par chèque accepté ?,payment
+نخلص كي نستلم,payment
+هل الدفع آمن,payment
+Peut-on payer sur place ?,payment
+Quel mode de règlement proposez-vous ?,payment
+Le paiement est-il possible en dinars ?,payment
+هل يمكن الدفع بالتقسيط,payment
+الخلاص يتعمل كيفاش,payment
+نجم نخلص بالكارط,payment
+nkhalles 3and el ista9bal ?,payment
+el khlas bel carte ynajjem ?,payment
+fama paiement 3and el livraison,payment
+Je règle en ligne ou à la réception ?,payment
+ممكن ندفع كاش,payment
+Quels sont les moyens de payer ?,payment
+Le produit est abîmé je veux le renvoyer,warranty
+Combien de mois de garantie ?,warranty
+نحب نبدل المنتج,warranty
+الكسوة فيها عيب,warranty
+Que faire si l'article ne fonctionne pas ?,warranty
+Y a-t-il un SAV ?,warranty
+Comment me faire rembourser un article ?,warranty
+المنتج وصل خارب كيفاش نرجعه,warranty
+هل توجد ضمانة على الأجهزة,warranty
+السلعة ما عجبتنيش نجم نرجعها,warranty
+garantie 9adech chhar ?,warranty
+el produit wsel kharab kifech nraja3ou,warranty
+nheb nbaddel el sel3a,warranty
+L'état des produits est-il vérifié ?,warranty
+Je veux faire une réclamation sur mon article,warranty
+فما إمكانية الاسترجاع,warranty
+Explique-moi les étapes pour acheter,how
+Comment utiliser le site ?,how
+كيفاش نعمل كوموند,how
+شنية الخطوات باش نشري,how
+"Je suis nouveau, comment ça se passe ?",how
+Pouvez-vous m'expliquer la procédure de commande ?,how
+كيف أتمكن من الشراء من الموقع,how
+ما هي طريقة العمل عندكم,how
+kifech na3mel commande 3andkom,how
+chnowa lazem na3mel bech nechri,how
+Comment s'y prendre pour acheter ?,how
+كيفاش يخدم الموقع,how
+c'est quoi le principe de votre plateforme ?,how
+كيف أطلب من هنا,how
+Comment passer ma première commande ?,how
+kifech tekhdem el plateforme,how
+Je veux ouvrir une boutique chez vous,sell
+Comment mettre mon téléphone en vente ?,sell
+نحب نولي بائع,sell
+كيفاش نحط إعلان,sell
+J'aimerais vendre des meubles sur votre site,sell
+Comment proposer mes articles à la vente ?,sell
+أريد عرض منتجاتي للبيع,sell
+كيف أسجل كبائع,sell
+عندي كمبيوتر نحب نبيعو,sell
+nheb nwalli bayaa 3andkom,sell
+kifech nbi3 7ajti,sell
+Je suis intéressé pour devenir vendeur,sell
+Combien vous prenez de commission ?,sell
+نجم نبيع حوايجي القديمة,sell
+inscription pour vendre,sell
+nheb na3mel annonce lil bi3,sell
+Mon colis n'est toujours pas arrivé où est-il ?,tracking
+Je veux voir l'état de ma commande,tracking
+طلبيتي ما وصلتش,tracking
+وين وصلت الكوموند,tracking
+Quand mon colis va arriver ?,tracking
+J'ai commandé la semaine dernière sans nouvelles,tracking
+أريد معرفة حالة طلبي,tracking
+وينو الكولي متاعي,tracking
+win wasel el colis mte3i,tracking
+commandti mazalet ma wsletch,tracking
+Pouvez-vous me dire où se trouve ma commande ?,tracking
+Ma commande est partie ?,tracking
+رقم تتبع الطلبية,tracking
+el colis mte3i ta2akhar barcha,tracking
+Je voudrais voir mon dernier achat,tracking
+الطلبية متاعي وين,tracking
+Je veux parler avec une vraie personne,human
+Un conseiller peut me joindre ?,human
+نحب واحد يعيطلي,human
+ممكن نحكي مع مسؤول,human
+Pouvez-vous demander à quelqu'un de m'appeler ?,human
+J'aimerais qu'on me rappelle,human
+Je cherche à joindre un responsable,human
+أريد أن يكلمني موظف,human
+nheb wa7ed yetsel bia,human
+3ayetli ken tnajem,human
+Je voudrais un échange téléphonique avec un conseiller,human
+نحب نتصل بخدمة الحرفاء,human
+Passez-moi le service client,human
+nheb n7ki m3a insen,human
+Un agent peut me contacter ?,human
+عيطو لي بالله,human
+Je cherche un téléphone Samsung,product_search
+Avez-vous des écouteurs ?,product_search
+نحوس على ساعة,product_search
+عندكم باسكيط,product_search
+nheb robe soirée,product_search
+Un pull pour l'hiver,product_search
+Je voudrais un écran d'ordinateur,product_search
+Avez-vous une trottinette électrique ?,product_search
+Je cherche un canapé d'occasion,product_search
+عندكم تلفزة,product_search
+نحب نشري كرسي,product_search
+nheb ps5,product_search
+3andkom airpods,product_search
+fama frigo ?,product_search
+Montrez-moi des sacs à dos,product_search
+Un smartphone à moins de 600 dinars,product_search
+Je veux une lampe de bureau,product_search
+laptop gaming,product_search
+ordinateur HP,product_search
+chaussures de sport homme,product_search
+robe de mariée,product_search
+عندكم سخان ماء,product_search
+بوصلة دراجة,product_search
+nheb sa3a rkhisa,product_search
+cadeau pour maman,product_search
+Je cherche une montre connectée,product_search
+des baskets en bon état,product_search
+ماكينة قهوة,product_search
+nhawes 3la machine 9ahwa,product_search
+tablette Samsung,product_search
+les dernières annonces,product_search
+Je veux voir les nouveautés,product_search

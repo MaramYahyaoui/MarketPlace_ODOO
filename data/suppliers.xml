@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+  <record id="supplier_1" model="res.partner">
+    <field name="name">TechOccaz Tunis</field>
+    <field name="company_type">company</field>
+    <field name="is_marketplace_supplier" eval="True"/>
+    <field name="supplier_commission">10</field>
+    <field name="email">contact@techoccaz.tn</field>
+    <field name="phone">+216 71 000 101</field>
+    <field name="street">Zone commerciale</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="supplier_2" model="res.partner">
+    <field name="name">Mode Seconde Vie Sfax</field>
+    <field name="company_type">company</field>
+    <field name="is_marketplace_supplier" eval="True"/>
+    <field name="supplier_commission">12</field>
+    <field name="email">contact@modesv.tn</field>
+    <field name="phone">+216 74 000 202</field>
+    <field name="street">Zone commerciale</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="supplier_3" model="res.partner">
+    <field name="name">Maison &amp; Beauté Sousse</field>
+    <field name="company_type">company</field>
+    <field name="is_marketplace_supplier" eval="True"/>
+    <field name="supplier_commission">10</field>
+    <field name="email">contact@maisonbeaute.tn</field>
+    <field name="phone">+216 73 000 303</field>
+    <field name="street">Zone commerciale</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="supplier_4" model="res.partner">
+    <field name="name">Sport Troc Monastir</field>
+    <field name="company_type">company</field>
+    <field name="is_marketplace_supplier" eval="True"/>
+    <field name="supplier_commission">8</field>
+    <field name="email">contact@sporttroc.tn</field>
+    <field name="phone">+216 73 000 404</field>
+    <field name="street">Zone commerciale</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+</odoo>

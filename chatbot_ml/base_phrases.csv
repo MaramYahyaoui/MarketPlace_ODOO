@@ -1,0 +1,1380 @@
+﻿message,intent
+منتج,product_search
+مرحبا كيف حالك,greeting
+Combien de temps pour la livraison à Gabès ?,delivery
+annonces jdida,product_search
+Ma commande est-elle confirmée ?,tracking
+أين طلبيتي,tracking
+nheb nwalli fournisseur,sell
+nchoufek 9rib,bye
+Peut-on payer avec Mastercard ?,payment
+تلفون رخيص,product_search
+jean comme neuf,product_search
+جاكيت أقل من 500 دينار,product_search
+rasoir moins de 300 dinars,product_search
+Comment déposer un produit en vente ?,sell
+ما هي فكرة الموقع,how
+Le paiement en ligne est-il sécurisé ?,payment
+هل لديكم عطر,product_search
+bye bslema,bye
+veste en cuir,product_search
+À la prochaine,bye
+حالة الطلب,tracking
+Numéro de suivi de ma commande,tracking
+أبحث عن جينز,product_search
+je voudrais acheter sac,product_search
+نخلص كاش,payment
+أريد شراء شاحن,product_search
+avez-vous sac à main ?,product_search
+أبحث عن تلفزيون,product_search
+شحال التوصيل,delivery
+shokran,thanks
+prix friteuse,product_search
+montre connectée à moins de 1500 dt,product_search
+oui,fallback
+طلبيتي ما وصلتش,tracking
+Je veux joindre le service client,human
+Merci beaucoup,thanks
+sac à moins de 200 dt,product_search
+وداعا,bye
+Je veux parler à un conseiller,human
+Salut à bientôt,bye
+هل تقبلون الدفع بالبطاقة,payment
+yaatik essa7a,thanks
+micro-ondes moins de 300 dinars,product_search
+La livraison est gratuite à partir de combien ?,delivery
+écouteurs bluetooth en bon état,product_search
+je veux shampoing,product_search
+el produit mouch kima fil annonce,warranty
+nkhalles bel e-dinar,payment
+kalmouni,human
+ceinture pas cher,product_search
+Résultat du foot,fallback
+أبحث عن دراجة,product_search
+نحب نفتح حساب مورد,sell
+nnajem nbi3 3andkom,sell
+je veux matelas,product_search
+je voudrais acheter kit maquillage,product_search
+montrez-moi ordinateur portable,product_search
+nheb nbi3 telifouni,sell
+kifech el khlas,payment
+التوصيل للدار ممكن,delivery
+Quels sont les modes de paiement ?,payment
+nheb nchri chargeur,product_search
+Je veux vendre mes vêtements,sell
+Comment s'inscrire sur le site ?,how
+iphone d'occasion,product_search
+وين وصلت الكوموند,tracking
+kifech nzid lel panier,how
+smartphone à moins de 80 dt,product_search
+أريد تتبع طلبي,tracking
+Suivi commande,tracking
+kalemni bel tilifoun,human
+matelas,product_search
+Montrez-moi les nouveautés,product_search
+نحب نبيع,sell
+فسرلي كيفاش نشري,how
+ya3ichek,thanks
+clavier mécanique budget 150,product_search
+Paiement par carte visa ?,payment
+ahla bik,greeting
+bottes comme neuf,product_search
+Salam,greeting
+nheb nchri pc portable,product_search
+rayon beauté,product_search
+mouch mouhem,fallback
+Quel temps fait-il demain ?,fallback
+tapis de yoga d'occasion,product_search
+الخلاص كاش ممكن,payment
+يعطيك الصحة برشا,thanks
+أريد استرجاع أموالي,warranty
+twasslou lel kef,delivery
+Pouvez-vous m'appeler ?,human
+ما هي نتيجة المباراة,fallback
+bslema,bye
+slm,greeting
+تلفزيون أقل من 1000 دينار,product_search
+أهلا بيك,greeting
+Est-ce que je peux payer par mandat ?,payment
+نحب نشوف الكوموندات متاعي,tracking
+لابتوب,product_search
+el paiement ykoun kifech,payment
+أريد شراء خلاط,product_search
+شرح طريقة الشراء,how
+non,fallback
+نحب نكلم موظف,human
+Pouvez-vous vérifier ma commande ?,tracking
+vous avez cafetière ?,product_search
+prix sac,product_search
+je voudrais acheter valise,product_search
+قداش مدة الضمان,warranty
+je recherche bouilloire,product_search
+quoi de neuf,product_search
+عيشك برشا على المساعدة,thanks
+lampe,product_search
+je recherche manteau,product_search
+Je voudrais suivre mon colis,tracking
+Livraison à domicile disponible ?,delivery
+quels téléphones avez-vous ?,product_search
+table basse à moins de 300 dt,product_search
+Est-ce qu'on peut payer en trois fois ?,payment
+123,fallback
+Comment fonctionne le SAV ?,warranty
+raquette de tennis,product_search
+montrez-moi micro-ondes,product_search
+Les produits d'occasion sont-ils fiables ?,warranty
+Où en est mon colis ?,tracking
+vous avez smartphone ?,product_search
+Vous livrez où ?,delivery
+Statut de ma commande,tracking
+Appelez-moi,human
+Comment se passe le paiement ?,payment
+هل لديكم جينز,product_search
+parfum rkhis,product_search
+vous avez poussette ?,product_search
+شكون ربح الماتش,fallback
+9adech el livraison lel sfax,delivery
+mersi barcha,thanks
+mdrr,fallback
+collier,product_search
+Je veux parler avec un vrai agent,human
+3aslema,greeting
+honor budget 800,product_search
+nheb samsung,product_search
+هل لديكم قميص,product_search
+Parle-moi de toi,fallback
+Salut ça va,greeting
+yaatik essa7a barcha,thanks
+À demain,bye
+Je veux payer par carte bancaire,payment
+كم الساعة,fallback
+عندكم تلفون,product_search
+J'ai reçu un article cassé,warranty
+portefeuille d'occasion,product_search
+robe d'été à moins de 500 dt,product_search
+Comment devenir vendeur ?,sell
+nkhalles bel visa,payment
+Comment s'inscrire comme vendeur ?,sell
+msa el khir,greeting
+nheb nraja3 el produit,warranty
+besslema barcha,bye
+7kili nokta,fallback
+qsdfg,fallback
+نحب ماكياج,product_search
+ah bon,fallback
+9adech ye5ou el tawsil,delivery
+vous avez ventilateur ?,product_search
+Je dois payer avant la livraison ?,payment
+chnowa toro9 el khlas,payment
+je sais pas,fallback
+Génial merci,thanks
+Livraison avec Aramex possible ?,delivery
+je voudrais acheter redmi note,product_search
+كيفاش تخدم,how
+تسلم,thanks
+احكي لي قصة,fallback
+ما فهمتش كيفاش نكوموندي,how
+Que faire si le produit ne correspond pas à l'annonce ?,warranty
+chnowa el khotowat bech nechri,how
+ya3ichek barcha,thanks
+mixeur budget 80,product_search
+Quel est l'état de ma commande ?,tracking
+كيفاش نطلب,how
+souris sans fil budget 300,product_search
+الكولي ما وصلنيش,tracking
+Le paiement contre remboursement existe ?,payment
+كيفاش نبيع حوايجي,sell
+Comment régler ma commande ?,payment
+je voudrais acheter shampoing,product_search
+Top merci,thanks
+كم مدة الضمان,warranty
+sac à main à moins de 50 dt,product_search
+macbook en bon état,product_search
+فما إرجاع,warranty
+chnowa el 9ass,fallback
+je veux redmi note,product_search
+Quel est le tarif de livraison pour Tunis ?,delivery
+شكون رئيس الجمهورية,fallback
+Qui est le président ?,fallback
+el tawsil blech,delivery
+chaise moins de 500 dinars,product_search
+كيفاش نخلص,payment
+3andkom jean,product_search
+nheb iphone,product_search
+فما كمبيوتر,product_search
+نحوس على كمبيوتر محمول,product_search
+Yo,greeting
+مرحبا,greeting
+je cherche bracelet,product_search
+تصبح على خير,bye
+التلفون خرب,warranty
+vous avez fer à repasser ?,product_search
+bouilloire pas cher,product_search
+طابعة,product_search
+إلى اللقاء,bye
+Quand dois-je payer ?,payment
+nheb conseiller y3aytli,human
+el produit fih 3eib,warranty
+Livraison dans toute la Tunisie ?,delivery
+barakallah fik,thanks
+nnajem nkhalles bel tak7it,payment
+aspirateur robot à moins de 1000 dt,product_search
+Passez-moi quelqu'un du support,human
+je cherche appareil photo,product_search
+vous avez appareil photo ?,product_search
+fama khlas bel carte,payment
+catégorie smartphones,product_search
+3aslema 3alikom,greeting
+اهلا بيكم,greeting
+montrez-moi tablette,product_search
+Comment passer une commande ?,how
+Je veux un remboursement,warranty
+vous avez canapé ?,product_search
+شكرا لك,thanks
+C'est tout au revoir,bye
+kifech nesta3mel el site,how
+C'est quoi Seconde Vie ?,how
+bague d'occasion,product_search
+saha besslema,bye
+Je veux déposer des articles à vendre,sell
+je veux fer à repasser,product_search
+شكون إنت,fallback
+je cherche chemise,product_search
+marhba,greeting
+كيفاش نولي مورد,sell
+Comment acheter sur votre site ?,how
+Que se passe-t-il si l'article est abîmé ?,warranty
+ساك رخيص,product_search
+saha,thanks
+pantalon comme neuf,product_search
+télévision,product_search
+الكوموند ما جاتش,tracking
+توصلو لصفاقس,delivery
+Commande toujours pas livrée,tracking
+هل يوجد منتج,product_search
+Bonne soirée,bye
+Qui a gagné le match hier ?,fallback
+Livraison express ?,delivery
+كيف أنشر إعلانا,sell
+هلا,greeting
+Vous achetez des articles d'occasion ?,sell
+Statut de mon colis,tracking
+مكنسة رخيص,product_search
+set de casseroles moins de 100 dinars,product_search
+je recherche robe,product_search
+Je voudrais un rendez-vous téléphonique,human
+عندكم ماكياج,product_search
+ترسلو لقابس,delivery
+nheb nahki m3a insen mouch robot,human
+كيفاش نبيع كان عندي منتجات,sell
+Quelle est la capitale de la France ?,fallback
+أرني جاكيت,product_search
+je veux blouse en soie,product_search
+Quels transporteurs utilisez-vous ?,delivery
+!!!,fallback
+قميص رخيص,product_search
+el colis mte3i win,tracking
+bslema nchoufek,bye
+تلفون أقل من 500 دينار,product_search
+Bonne continuation,bye
+blabla,fallback
+Je vous remercie,thanks
+نحب نولي بائع,sell
+vous avez redmi note ?,product_search
+pull en bon état,product_search
+Je veux ouvrir une boutique chez vous,sell
+آخر الإعلانات,product_search
+vous avez vélo ?,product_search
+nheb ecouteurs,product_search
+prix redmi note,product_search
+ventilateur en bon état,product_search
+أريد شراء هاتف,product_search
+je cherche chargeur rapide,product_search
+kifech na3mel commande,how
+نحب نرجع فلوسي,warranty
+كيف أستخدم الموقع,how
+prix powerbank,product_search
+veste en bon état,product_search
+Je veux ouvrir un compte fournisseur,sell
+أريد ساعة,product_search
+vous avez casque ?,product_search
+نجم نبدل السلعة,warranty
+avez-vous bouilloire ?,product_search
+عطر أقل من 80 دينار,product_search
+prix micro-ondes,product_search
+أبحث عن شاحن,product_search
+nbaddel el produit,warranty
+عندكم آيفون,product_search
+Contactez-moi par téléphone,human
+parfum femme d'occasion,product_search
+prix sandales,product_search
+J'ai passé une commande hier où en est-elle ?,tracking
+y a-t-il infinix disponible ?,product_search
+Raconte-moi une blague,fallback
+téléphone moins de 1500 dinars,product_search
+prix appareil photo,product_search
+بالون رخيص,product_search
+التوصيل متاعكم قداش,delivery
+J'ai besoin d'un conseiller,human
+المنتج مش كيما في الإعلان,warranty
+sac,product_search
+نشوفك قريب,bye
+كريم رخيص,product_search
+شنية الخطوات باش نشري,how
+livraison fama,delivery
+أريد شراء كرة قدم,product_search
+kifech nkhalles,payment
+prix t-shirt,product_search
+nhawes 3la veste,product_search
+Livrez-vous à Djerba ?,delivery
+عسلامة عليكم,greeting
+نحب آيفون,product_search
+هل يمكنني إرجاع المنتج,warranty
+je cherche laptop,product_search
+avez-vous portefeuille ?,product_search
+ياخي نجم نحكي مع مستشار,human
+Inscription fournisseur,sell
+poussette comme neuf,product_search
+nheb nchouf commandeti,tracking
+ma3andkomch livraison,delivery
+Payer à la livraison ou en ligne ?,payment
+nkhalles bech nechri,payment
+مع السلامة,bye
+jean slim en bon état,product_search
+Merci pour votre aide,thanks
+Je veux voir mes commandes,tracking
+vélo,product_search
+أشكرك,thanks
+قداش التوصيل,delivery
+mersi 3al mosa3da,thanks
+prix souris sans fil,product_search
+lampe en bon état,product_search
+Salut à vous,greeting
+Je veux parler au service commercial,human
+ahla ahla,greeting
+أريد شراء حذاء,product_search
+peut-être,fallback
+sac à main comme neuf,product_search
+je voudrais acheter mixeur,product_search
+3andkom sbat,product_search
+Produit non conforme comment faire ?,warranty
+fama pc portable,product_search
+win wasel el colis,tracking
+شنوا الطقس اليوم,fallback
+نحب نشري روبة,product_search
+مش مهم,fallback
+عيطلي تو,human
+نجم نبيع عندكم,sell
+zzzz,fallback
+L'article est défectueux que faire ?,warranty
+vous avez powerbank ?,product_search
+werini montre,product_search
+كمبيوتر محمول,product_search
+n7eb parfum,product_search
+vous avez rasoir ?,product_search
+matelas moins de 300 dinars,product_search
+أريد شراء لابتوب,product_search
+9adech el commission 3al bi3,sell
+Mon colis n'est toujours pas arrivé,tracking
+Délai d'expédition ?,delivery
+Comment marche la plateforme ?,how
+أبحث عن مكياج,product_search
+je cherche macbook,product_search
+شحال ياخذ التوصيل,delivery
+kifech nakhdem,how
+nhawes 3la montre,product_search
+فما كمبيوتر محمول,product_search
+nheb nbaddel el commande mte3i produit,warranty
+avez-vous valise ?,product_search
+Comment passer commande étape par étape ?,how
+montre connectée pas cher,product_search
+collier comme neuf,product_search
+chhal el frais mta3 el livraison,delivery
+macbook a9al men 150,product_search
+pull moins de 1000 dinars,product_search
+هل لديكم مكنسة,product_search
+n7eb veste,product_search
+هل تشحنون إلى كل المدن,delivery
+asdfgh,fallback
+nhawes 3la ordi,product_search
+Bonjour l'équipe,greeting
+Pouvez-vous m'expliquer le processus d'achat ?,how
+بارك الله فيك,thanks
+montrez-moi bague,product_search
+Quel est le prix du pétrole ?,fallback
+je voudrais acheter sèche-cheveux,product_search
+y a-t-il veste en cuir disponible ?,product_search
+أريد منتج,product_search
+Comment fonctionne le site ?,how
+Mille mercis,thanks
+أبحث عن تلفون,product_search
+نحب نحكي مع انسان موش روبوت,human
+Quelle est la meilleure équipe ?,fallback
+قميص,product_search
+فما جينز,product_search
+أريد التحدث مع شخص حقيقي,human
+Salam alaykoum,greeting
+mixeur pas cher,product_search
+Combien de mois de garantie ?,warranty
+prix poussette,product_search
+quelque chose de pas cher,product_search
+el produit ma yekhdemch,warranty
+bouilloire moins de 300 dinars,product_search
+Quelle heure est-il ?,fallback
+raquette de tennis moins de 80 dinars,product_search
+L'article reçu est différent de la photo,warranty
+fassarli kifech nechri,how
+hmm,fallback
+lampe moins de 100 dinars,product_search
+Puis-je renvoyer le produit si je change d'avis ?,warranty
+quels ordinateurs avez-vous ?,product_search
+Que couvre la garantie ?,warranty
+Tu es un robot ?,fallback
+je recherche sandales,product_search
+haltères d'occasion,product_search
+مونتر,product_search
+montre connectée,product_search
+Combien de jours pour être livré ?,delivery
+nnajem nkhalles 3and el istilem,payment
+werini robe,product_search
+وين الكوموند متاعي,tracking
+prix honor,product_search
+عندكم مكنسة,product_search
+n7eb sbat,product_search
+9adech modet el dhaman,warranty
+nkhalles online,payment
+3andkom parfum,product_search
+ممكن نحكي مع مسؤول,human
+cafetière comme neuf,product_search
+produits jdod,product_search
+نحب صباط,product_search
+fama sbat,product_search
+haha,fallback
+robe comme neuf,product_search
+مكياج,product_search
+طرق الدفع,payment
+Où entrer mes informations de carte ?,payment
+nhawes 3la sabbat,product_search
+short d'occasion,product_search
+Où je dépose mes annonces ?,sell
+نحب نرجع المنتج,warranty
+nheb nkalem mosta4ar,human
+أبحث عن كمبيوتر,product_search
+robot cuiseur à moins de 500 dt,product_search
+شنوة الأحوال,greeting
+vous avez tablette ?,product_search
+تتبع طلبي,tracking
+sbe7 el khir,greeting
+هل يوجد شامبو,product_search
+المنتج لا يعمل,warranty
+collier moins de 500 dinars,product_search
+t-shirt en bon état,product_search
+نحب جاكيت,product_search
+salem,greeting
+Expliquez-moi le fonctionnement,how
+montrez-moi portefeuille,product_search
+Ok d'accord,fallback
+samsung galaxy moins de 1500 dinars,product_search
+جينز رخيص,product_search
+nheb nsuivi commande,tracking
+honor pas cher,product_search
+Merci au revoir,bye
+Donne-moi une recette de couscous,fallback
+besslema nchoufek,bye
+haja rkhisa,product_search
+nheb na3mel annonce,sell
+je veux bottes,product_search
+Quels sont les frais de livraison ?,delivery
+Je veux un humain,human
+manteau en bon état,product_search
+Rappelez-moi s'il vous plaît,human
+أهلا وسهلا,greeting
+أريد أن أبيع منتجاتي,sell
+je cherche téléphone,product_search
+هل لديكم كريم,product_search
+قميص أقل من 800 دينار,product_search
+هل لديكم طابعة,product_search
+les nouveautés,product_search
+casque budget 100,product_search
+je veux jean slim,product_search
+الكوموند متاعي تأخرت,tracking
+Quelles sont les options de règlement ?,payment
+je recherche valise,product_search
+nheb n7ki m3a responsable,human
+tawsil 9adech,delivery
+imprimante d'occasion,product_search
+avez-vous coque de protection ?,product_search
+Je veux retourner ma commande,warranty
+كيفاش نكوموندي,how
+مرحبا بيك,greeting
+avez-vous blouse en soie ?,product_search
+نحب كمبيوتر,product_search
+rien,fallback
+Comment utiliser votre plateforme ?,how
+أريد شراء دراجة,product_search
+je voudrais acheter clavier mécanique,product_search
+Je ne veux pas parler à un robot,human
+vélo pas cher,product_search
+pull,product_search
+شكرا على المساعدة,thanks
+prix robot cuiseur,product_search
+صباح الخير عليكم,greeting
+je recherche robot cuiseur,product_search
+laptop rkhis,product_search
+ما هي حالة المنتجات,warranty
+Quel est le délai de livraison ?,delivery
+Thanks,thanks
+فما ماكياج,product_search
+micro-ondes budget 100,product_search
+الضمان قداش من شهر,warranty
+وريني تليفون سامسونغ,product_search
+وريني صباط,product_search
+عندي حوايج نحب نبيعها,sell
+Je voudrais parler à quelqu'un,human
+console de jeux budget 300,product_search
+nheb wa7ed y3aytli,human
+montrez-moi jouet,product_search
+avez-vous pantalon ?,product_search
+chnia jdid,product_search
+أريد شراء حقيبة,product_search
+escarpins,product_search
+A tout à l'heure,bye
+Quelle commission prenez-vous sur les ventes ?,sell
+Je voudrais proposer mes vêtements à la vente,sell
+ahla w sahla,greeting
+ما هي عمولتكم على المبيعات,sell
+Je veux proposer mes produits,sell
+On se reparle plus tard,bye
+chaise en bon état,product_search
+bof,fallback
+samsung,product_search
+3aychek,thanks
+prix jean,product_search
+أريد شراء تلفزيون,product_search
+Parfait merci,thanks
+متى تصل طلبيتي,tracking
+ما هي طرق التوصيل,delivery
+كل الهواتف,product_search
+Vous livrez à Nabeul ?,delivery
+هههه,fallback
+شكرا جزيلا,thanks
+nchoufek ba3d,bye
+Mon colis est en retard,tracking
+Je ne comprends pas comment commander,how
+ما هي مدة التوصيل,delivery
+وين وصل الكولي متاعي,tracking
+Est-ce que je peux me faire rembourser ?,warranty
+powerbank d'occasion,product_search
+win el colis mte3i,tracking
+avez-vous écouteurs bluetooth ?,product_search
+Merci et bonne journée,bye
+حاجة رخيصة,product_search
+abc,fallback
+نجم نخلص بالتقسيط,payment
+Un grand merci,thanks
+prix iphone 13,product_search
+Bonsoir à tous,greeting
+Bonjour comment allez-vous,greeting
+nhawes 3la pc portable,product_search
+montrez-moi montre,product_search
+Je dois partir à bientôt,bye
+فستان رخيص,product_search
+نحب ساك,product_search
+حكيلي نكتة,fallback
+labes 3lik,greeting
+أريد شراء كمبيوتر,product_search
+Un agent peut m'aider ?,human
+أراك لاحقا,bye
+الكسوة فيها عيب,warranty
+Merci beaucoup pour votre aide,thanks
+نحب تلفون,product_search
+Quelles conditions pour vendre sur le site ?,sell
+Comment récupérer l'argent de mes ventes ?,sell
+je recherche cafetière,product_search
+avez-vous canapé ?,product_search
+wa9tech yousel el colis,delivery
+أحدث المنتجات,product_search
+je recherche crème hydratante,product_search
+Salut,greeting
+Je peux vendre des chaussures ici ?,sell
+Est-ce qu'il y a un retrait en magasin ?,delivery
+كيف أنشئ حسابا,how
+روبة,product_search
+dhaman 3andkom,warranty
+3andkom laptop,product_search
+veste moins de 2000 dinars,product_search
+ما هي سياسة الإرجاع,warranty
+n7eb samsung,product_search
+Au revoir,bye
+Mes achats récents,tracking
+je recherche shampoing,product_search
+Puis-je vendre sur votre plateforme ?,sell
+Comment choisir un article ?,how
+عندكم كمبيوتر,product_search
+Bonne soirée à vous,bye
+وقتاش يوصلني الكولي,delivery
+أين طلبي,tracking
+montrez-moi iphone,product_search
+Livraison en 24h possible ?,delivery
+Merci infiniment,thanks
+Bonne journée,bye
+chnowa esmek,fallback
+vous avez puzzle ?,product_search
+أبحث عن حذاء,product_search
+je veux faire un cadeau,product_search
+werini kompiutar,product_search
+nheb nchri parfum,product_search
+bracelet à moins de 80 dt,product_search
+baskets running moins de 300 dinars,product_search
+التوصيل ببلاش,delivery
+أريد كرة قدم,product_search
+Acceptez-vous les cartes e-Dinar ?,payment
+commandti win wslet,tracking
+المنتج فيه عيب,warranty
+كيف اشتري,how
+Aidez-moi à comprendre le site,how
+هل لديكم دراجة,product_search
+parfum femme à moins de 200 dt,product_search
+ahla bikom,greeting
+...,fallback
+nheb nraja3 flousi,warranty
+tapis de yoga budget 2000,product_search
+aramex twasslou biha,delivery
+labes,greeting
+canapé,product_search
+Je veux discuter avec un responsable,human
+shkrn,thanks
+nheb nokhrej annonce,sell
+تليفون سامسونغ رخيص,product_search
+des idées de cadeaux ?,product_search
+ordi rkhis,product_search
+3ayetli,human
+Comment ça se passe quand j'achète ?,how
+نحب نشري جينز,product_search
+ma na3refch,fallback
+السلعة ما تطابقش الصورة,warranty
+Coucou tout le monde,greeting
+kifech nbi3 el 7ouayej,sell
+je cherche un cadeau,product_search
+je recherche short,product_search
+Quand ma commande arrive-t-elle ?,tracking
+Je souhaite publier une annonce,sell
+iphone 13 moins de 500 dinars,product_search
+وريني بالون,product_search
+telifoun rkhis,product_search
+je cherche jouet,product_search
+je voudrais acheter set de casseroles,product_search
+jean,product_search
+متى يصل الطلب,delivery
+Historique de mes commandes,tracking
+el livraison tkallef 9adech,delivery
+عسلامة,greeting
+مرسي,thanks
+هل يمكنني البيع عندكم,sell
+n7eb telifoun,product_search
+Bonjour tout le monde,greeting
+أرني عطر,product_search
+نحب هدية,product_search
+y a-t-il sac à dos disponible ?,product_search
+euh,fallback
+nheb nwalli bayaa,sell
+Quel est le principe du site ?,how
+lunettes de soleil comme neuf,product_search
+Bonjour à vous,greeting
+Comment vendre mes articles ?,sell
+Comment fonctionne l'espace fournisseur ?,sell
+je recherche samsung galaxy,product_search
+twasslou lel mahdia,delivery
+نلقاك بعد,bye
+حقيبة رخيص,product_search
+Quelles sont les étapes pour commander ?,how
+شوفلي الجديد,product_search
+كيف يعمل الموقع,how
+je cherche friteuse,product_search
+casque,product_search
+je veux haltères,product_search
+أريد لابتوب,product_search
+كيفاش نعمل كوموند,how
+mafhamtech kifech ncommandi,how
+barcha mersi,thanks
+نحب مستشار يعيطلي,human
+فما شاحن,product_search
+c'est nul,fallback
+Quel est le sens de la vie ?,fallback
+el commande mte3i ma wsletch,tracking
+نحب نحكي مع واحد من الفريق,human
+3ayetli bil allah,human
+test,fallback
+شنوة طرق التوصيل,delivery
+كيف اطلب منتج,how
+n7eb n7ki m3a wa7ed,human
+وريني جينز,product_search
+وين الكوموندات متاعي,tracking
+كيفاش نشري,how
+twasslou l kol tounes,delivery
+sac a9al men 50,product_search
+Comment faire pour acheter ?,how
+Je souhaite être rappelé,human
+je recherche chargeur rapide,product_search
+les téléphones disponibles,product_search
+Salut l'équipe,greeting
+avez-vous ballon de football ?,product_search
+نخلص أونلاين,payment
+هل يوجد تلفون,product_search
+قداش العمولة على البيع,sell
+توصلو لكل تونس,delivery
+Comment tu t'appelles ?,fallback
+montrez-moi collier,product_search
+prix coque de protection,product_search
+فما مونتر,product_search
+avez-vous laptop ?,product_search
+prix chargeur rapide,product_search
+هل يوجد كرة قدم,product_search
+عندكم صباط,product_search
+Comment faire pour régler mon achat ?,payment
+vous avez robe ?,product_search
+vous avez montre ?,product_search
+sac à dos pas cher,product_search
+chkoun enti,fallback
+Comment payer ma commande en ligne ?,payment
+هل لديكم ساعة,product_search
+شنوة طرق الخلاص,payment
+khlas 3and el tawsil,payment
+بالسلامة,bye
+في أمان الله,bye
+je voudrais acheter ballon de football,product_search
+Y a-t-il des frais de port ?,delivery
+y a-t-il set de casseroles disponible ?,product_search
+ok,fallback
+هل يوجد مكنسة,product_search
+يعيشك برشا,thanks
+فما جاكيت,product_search
+Vous acceptez le virement ?,payment
+Vous expédiez à Sousse ?,delivery
+مكياج أقل من 100 دينار,product_search
+أريد شراء ساعة,product_search
+y a-t-il lunettes de soleil disponible ?,product_search
+avez-vous kit maquillage ?,product_search
+avez-vous infinix ?,product_search
+ساعة رخيص,product_search
+avez-vous jean ?,product_search
+vous avez livre ?,product_search
+twasslou l jerba,delivery
+avez-vous haltères ?,product_search
+أي شيء,fallback
+شكرا مع السلامة,bye
+Pouvez-vous me contacter par téléphone ?,human
+Écris-moi un poème,fallback
+nkhalles bel carte,payment
+rideaux moins de 100 dinars,product_search
+nhawes 3la casque,product_search
+souris sans fil d'occasion,product_search
+twasslou lel sahel,delivery
+جاكيت,product_search
+jouet en bon état,product_search
+وريني ماكياج,product_search
+Garantie sur les téléphones d'occasion ?,warranty
+avez-vous table basse ?,product_search
+توصلو لمدنين,delivery
+wine commande mte3i,tracking
+écouteurs bluetooth moins de 300 dinars,product_search
+أرني كريم,product_search
+كيفاش نزيد للسلة,how
+Je voudrais vendre mon ordinateur,sell
+a bientot inchallah,bye
+شنوة الكمبيوترات اللي عندكم,product_search
+عطر,product_search
+Mon colis est perdu,tracking
+tablette pas cher,product_search
+kifech na3mel compte,how
+نحب نشري برفان,product_search
+nheb nef7a7 compte fournisseur,sell
+pull d'occasion,product_search
+shampoing moins de 300 dinars,product_search
+fama iphone,product_search
+werini barfan,product_search
+enceinte bluetooth moins de 1000 dinars,product_search
+Pouvez-vous me rappeler demain ?,human
+je veux kit maquillage,product_search
+Combien font 2 plus 2 ?,fallback
+3andkom sac,product_search
+Passez-moi un agent,human
+werini sbat,product_search
+نحب روبة,product_search
+table basse en bon état,product_search
+خلاط أقل من 50 دينار,product_search
+n7eb ordi,product_search
+n7eb robe,product_search
+manteau à moins de 80 dt,product_search
+كيفاش نحط إعلان,sell
+Je veux connaître l'avancement de ma commande,tracking
+كيف أضيف إلى السلة,how
+werini casque,product_search
+nkhalles cash,payment
+Livraison le week-end ?,delivery
+veste,product_search
+prix imprimante,product_search
+je recherche tablette,product_search
+كيف أقوم بالطلب,how
+Je te remercie,thanks
+je voudrais acheter iphone 13,product_search
+ساك اقل من 500,product_search
+Comment ça fonctionne ici ?,how
+escarpins budget 300,product_search
+هل يوجد جاكيت,product_search
+نحب كاسك,product_search
+نحب نحكي مع شخص حقيقي,human
+طابعة رخيص,product_search
+bague en bon état,product_search
+طلبيتي لم تصل,tracking
+jean rkhis,product_search
+ballon de football en bon état,product_search
+sandales à moins de 150 dt,product_search
+وريني شاحن,product_search
+حذاء,product_search
+عيطولي بالله,human
+يسلمو,thanks
+bslama,bye
+أريد تلفون,product_search
+فما توصيل سريع,delivery
+هل لديكم سماعات,product_search
+آيفون اقل من 800,product_search
+chargeur rkhis,product_search
+الدفع بالبطاقة البنكية,payment
+بسلامة,bye
+الكولي تعطل,tracking
+y a-t-il imprimante disponible ?,product_search
+3andi 7ouayej nheb nbi3ha,sell
+je cherche fer à repasser,product_search
+sèche-cheveux comme neuf,product_search
+أرغب في فتح حساب بائع,sell
+Je veux connaître les modes d'expédition,delivery
+console de jeux en bon état,product_search
+bottes pas cher,product_search
+Quelle est la météo à Tunis ?,fallback
+أريد بيع هاتفي,sell
+samsung galaxy d'occasion,product_search
+كيف أصبح مورّدا,sell
+Service après-vente disponible ?,warranty
+Hello,greeting
+sbah el khir,greeting
+y a-t-il chargeur rapide disponible ?,product_search
+je voudrais acheter souris sans fil,product_search
+كيف يمكنني الدفع,payment
+Je peux me faire livrer au bureau ?,delivery
+nbi3 sabbat,sell
+Bonsoir,greeting
+je cherche kit maquillage,product_search
+nheb montre,product_search
+je cherche robe d'été,product_search
+je voudrais acheter rideaux,product_search
+الكوموند متاعي تو وين,tracking
+sac à main d'occasion,product_search
+crème hydratante à moins de 1500 dt,product_search
+robe d'été en bon état,product_search
+ما هو سعر التوصيل إلى سوسة,delivery
+طلباتي السابقة,tracking
+Ma commande a-t-elle été expédiée ?,tracking
+je voudrais acheter jean slim,product_search
+Comment faire un gâteau ?,fallback
+montrez-moi sac à dos,product_search
+Qui prend en charge le retour ?,warranty
+je recherche ventilateur,product_search
+avez-vous jean slim ?,product_search
+nheb nbi3 el ordi mte3i,sell
+برفان رخيص,product_search
+je cherche poussette,product_search
+Comment procéder pour commander ?,how
+télévision en bon état,product_search
+lampe à moins de 200 dt,product_search
+wa9tech ramadan,fallback
+powerbank comme neuf,product_search
+وريني كوزينة,product_search
+أريد تلفزيون,product_search
+Comment ajouter mes produits à vendre ?,sell
+نحب نبيع الكمبيوتر متاعي,sell
+télévision à moins de 80 dt,product_search
+avez-vous escarpins ?,product_search
+جينز اقل من 200,product_search
+السلعة وصلتني مكسرة,warranty
+articles récents,product_search
+شنوا اسمك,fallback
+aslema,greeting
+هاتف أقل من 2000 دينار,product_search
+Est-ce que je peux payer en espèces ?,payment
+pantalon,product_search
+Hello tout le monde,greeting
+Je veux payer cash,payment
+ما هي خطوات الشراء,how
+Je veux échanger mon article,warranty
+prix manteau,product_search
+كيفاش نخلص الكوموند,payment
+Vous livrez à l'étranger ?,delivery
+nheb nahki m3a conseiller,human
+3andkom veste,product_search
+baskets running d'occasion,product_search
+شكرا على المعلومة,thanks
+werini laptop,product_search
+يعيشك,thanks
+Je veux vendre mon iPhone,sell
+vous avez rideaux ?,product_search
+أريد أن يتصل بي أحد,human
+اتصل بي من فضلك,human
+veste a9al men 80,product_search
+console de jeux comme neuf,product_search
+دراجة رخيص,product_search
+jouet comme neuf,product_search
+vous avez baskets running ?,product_search
+prix parfum,product_search
+infinix en bon état,product_search
+تحية طيبة,greeting
+سلام,greeting
+robe d'été comme neuf,product_search
+Frais de port ?,delivery
+Est-ce possible de récupérer sur place ?,delivery
+vous avez portefeuille ?,product_search
+lunettes de soleil à moins de 100 dt,product_search
+nnajem nraja3 el 7aja,warranty
+ما هي عاصمة فرنسا,fallback
+nhawes 3la macbook,product_search
+werini sabbat,product_search
+je cherche puzzle,product_search
+je recherche enceinte bluetooth,product_search
+parfum femme comme neuf,product_search
+lol,fallback
+je recherche tapis de yoga,product_search
+Ma commande n'est pas arrivée,tracking
+مكنسة اقل من 150,product_search
+نحب نشري مكنسة,product_search
+Comment je reçois ma commande ?,delivery
+vous avez chemise ?,product_search
+avez-vous aspirateur robot ?,product_search
+el commande mte3i fi tari9,tracking
+je cherche clavier mécanique,product_search
+Merci,thanks
+أبحث عن هاتف,product_search
+hhhh,fallback
+short moins de 800 dinars,product_search
+Qui a inventé internet ?,fallback
+اهلا يا صاحبي,greeting
+نحب واحد يعيطلي,human
+عيطوا لي من فضلكم,human
+n7eb chargeur,product_search
+Ciao,bye
+لاباس,greeting
+nheb kompiutar,product_search
+صباح الخير,greeting
+prix tapis de yoga,product_search
+Bonne nuit,bye
+Les produits ont-ils des défauts ?,warranty
+يعيشك بالسلامة,bye
+je voudrais acheter téléphone,product_search
+Comment joindre un conseiller ?,human
+حقيبة,product_search
+prix veste,product_search
+montrez-moi crème hydratante,product_search
+أهلا بك,greeting
+Au revoir et merci,bye
+besslema yaatik essa7a,bye
+je veux smartphone,product_search
+هل تم شحن طلبي,tracking
+nheb sabbat,product_search
+commandti ta2akharet,tracking
+Je demande à être rappelé,human
+el garantie 9adech chhar,warranty
+robot cuiseur comme neuf,product_search
+barfan rkhis,product_search
+el khlas amen,payment
+table basse moins de 1000 dinars,product_search
+نحب نتبع الكوموند,tracking
+شحال مدة الشحن,delivery
+chkoun rbe7 el match,fallback
+sandales moins de 800 dinars,product_search
+كيفاش نعمل حساب,how
+السلام عليكم,greeting
+je cherche coque de protection,product_search
+Hi,greeting
+Quand a lieu la prochaine coupe du monde ?,fallback
+nheb nchri iphone,product_search
+fer à repasser pas cher,product_search
+nheb cadeau,product_search
+"Je suis un particulier, puis-je vendre ?",sell
+Où est mon colis ?,tracking
+nheb barfan,product_search
+mdr,fallback
+Quel âge as-tu ?,fallback
+فما بالون,product_search
+أريد التحدث مع موظف,human
+iphone à moins de 80 dt,product_search
+je veux ordinateur portable,product_search
+وريني آيفون,product_search
+وريني تلفون,product_search
+Un conseiller peut me contacter ?,human
+Le produit est tombé en panne,warranty
+el telifoun kharab,warranty
+je recherche honor,product_search
+veste en cuir à moins de 200 dt,product_search
+Les articles sont-ils testés ?,warranty
+je voudrais acheter casque,product_search
+chnowa el jaw,fallback
+y a-t-il blouse en soie disponible ?,product_search
+livre,product_search
+نحب تليفون سامسونغ,product_search
+نحب نشري صباط,product_search
+friteuse moins de 1000 dinars,product_search
+Comment devenir partenaire vendeur ?,sell
+3andi sel3a lil bi3,sell
+Quelle garantie sur les laptops ?,warranty
+مرحبا بكم,greeting
+bslema mersi,bye
+كيفاش نستعمل الموقع,how
+wa9tech twasselni commandti,tracking
+Mes commandes,tracking
+je cherche écouteurs bluetooth,product_search
+Je n'ai pas reçu ma commande,tracking
+باهي يعيشك,thanks
+Je veux suivre ma commande,tracking
+???,fallback
+أريد فستان,product_search
+Merci c'est gentil,thanks
+Comment publier mes produits sur le site ?,sell
+kifech nwalli mawred,sell
+كم سعر الشحن,delivery
+chnowa fekret el site,how
+هل يمكن الاستبدال,warranty
+je veux laptop,product_search
+في امان الله,bye
+أبحث عن فستان,product_search
+je recherche aspirateur robot,product_search
+3andkom macbook,product_search
+Bonjour monsieur,greeting
+matelas comme neuf,product_search
+veste en cuir comme neuf,product_search
+Je veux parler à une vraie personne,human
+puzzle,product_search
+Je veux qu'un agent me rappelle,human
+ordinateur portable comme neuf,product_search
+هل يوجد ضمان,warranty
+ecouteurs rkhis,product_search
+nheb sac,product_search
+Comment utiliser le site ?,how
+robe a9al men 300,product_search
+عندكم كاسك,product_search
+كاسك,product_search
+أهلا,greeting
+ventilateur moins de 300 dinars,product_search
+mersi,thanks
+Quelle est la durée de la garantie ?,warranty
+vous avez parfum ?,product_search
+نجم نرجع السلعة كان ما عجبتنيش,warranty
+فما روبة,product_search
+asslema,greeting
+ya3tik essa7a,thanks
+نحوس على مونتر,product_search
+Bonjour,greeting
+vélo en bon état,product_search
+نحب ننشر إعلان,sell
+n7eb sabbat,product_search
+أريد مكياج,product_search
+je recherche set de casseroles,product_search
+Chante une chanson,fallback
+shokran barcha,thanks
+نحوس على بالون,product_search
+أريد شراء شامبو,product_search
+canapé en bon état,product_search
+Suivre mon achat,tracking
+هل يمكنني الدفع نقدا,payment
+À plus tard,bye
+Je voudrais savoir le prix de la livraison,delivery
+je veux infinix,product_search
+short comme neuf,product_search
+كيف أصبح بائعا,sell
+السلام عليكم ورحمة الله,greeting
+Je souhaite régler en espèces à la livraison,payment
+nkhalles kif nousel,payment
+وريني مونتر,product_search
+xyz,fallback
+Comment valider ma commande ?,how
+Payer par chèque possible ?,payment
+Mettez-moi en relation avec un agent,human
+console de jeux à moins de 500 dt,product_search
+kifech yekhdem el site hedha,how
+منتج أقل من 1000 دينار,product_search
+كمبيوتر,product_search
+prix rasoir,product_search
+كم يستغرق التوصيل,delivery
+Donnez-moi un numéro pour vous appeler,human
+وقتاش الماتش,fallback
+Hey,greeting
+werini telifoun,product_search
+ياسر مرحبا,greeting
+جزاك الله خيرا,thanks
+Je veux devenir fournisseur,sell
+montrez-moi samsung galaxy,product_search
+Je peux payer à la réception ?,payment
+مشكور,thanks
+كرة قدم رخيص,product_search
+هل يوجد حقيبة,product_search
+كوزينة اقل من 300,product_search
+je cherche livre,product_search
+nheb nchouf el commande mte3i,tracking
+ندفع كي يوصلني الكولي,payment
+kifech tekhdem el site,how
+Merci bien,thanks
+Coucou,greeting
+اتصلوا بي,human
+Il me faut un humain pas un robot,human
+نجم نبيع صبابط,sell
+prix cafetière,product_search
+commandti ma jatch,tracking
+ألف شكر,thanks
+استرجاع المبلغ,warranty
+J'ai des articles à vendre,sell
+y a-t-il raquette de tennis disponible ?,product_search
+بالسلامة يعيشك,bye
+ah d'accord,fallback
+ما نعرفش,fallback
+نخلص كي نستلم,payment
+هل لديكم خلاط,product_search
+3andkom montre,product_search
+Où en est ma commande ?,tracking
+aaaa,fallback
+barfan,product_search
+robe,product_search
+vous avez valise ?,product_search
+هل توصلون إلى صفاقس,delivery
+شامبو رخيص,product_search
+téléphone d'occasion,product_search
+je veux macbook,product_search
+باهي ماشي,fallback
+شكرا لكم,thanks
+puzzle comme neuf,product_search
+التوصيل لسوسة قداش,delivery
+Suivi de colis,tracking
+Délai de rétractation ?,warranty
+3andkom robe,product_search
+kalemouni tawa,human
+Où puis-je suivre mon colis ?,tracking
+Quelle est la qualité des produits d'occasion ?,warranty
+catégorie mode,product_search
+فما ضمان,warranty
+Je voudrais comprendre comment ça marche,how
+Merci pour l'information,thanks
+هل يوجد شاحن,product_search
+نحب نكلم خدمة الحرفاء,human
+Je veux vendre ma montre,sell
+nheb nchri telifoun,product_search
+Où est ma commande ?,tracking
+Quelles sont les étapes d'achat ?,how
+mixeur moins de 800 dinars,product_search
+nheb nchouf el jdid,product_search
+نحب نعرض سلعتي للبيع,sell
+هل الدفع آمن,payment
+je voudrais acheter aspirateur robot,product_search
+Je veux consulter mes commandes,tracking
+هل لديكم هاتف,product_search
+Est-ce qu'il y a une garantie ?,warranty
+عندي سلعة للبيع,sell
+Tu aimes le foot ?,fallback
+Bye,bye
+kifech nechri,how
+Puis-je être remboursé ?,warranty
+هل الكوموند تبعثت,tracking
+n7eb pc portable,product_search
+Quels moyens de paiement acceptez-vous ?,payment
+chnowa 7alet el produits,warranty
+كم تكلفة الشحن,delivery
+Bye bye,bye
+ahla,greeting
+Y a-t-il un paiement échelonné ?,payment
+3andkom samsung,product_search
+y a-t-il parfum disponible ?,product_search
+الله يعيشك,thanks
+تو نشوفك,bye
+parfum femme moins de 50 dinars,product_search
+عيطولي,human
+besslema,bye
+فستان,product_search
+y a-t-il laptop disponible ?,product_search
+Ok merci,thanks
+pantalon pas cher,product_search
+nheb nchri kompiutar,product_search
+je recherche sac à dos,product_search
+Est-ce que vous livrez partout en Tunisie ?,delivery
+chkoun rais el jomhouria,fallback
+je cherche iphone 13,product_search
+نحب نعرف الطقس,fallback
+Paiement à la livraison possible ?,payment
+شاحن رخيص,product_search
+هل يوجد توصيل للمنزل,delivery
+bracelet moins de 80 dinars,product_search
+lunettes de soleil,product_search
+هل المنتجات مفحوصة,warranty
+je voudrais acheter coque de protection,product_search
+أرني خلاط,product_search
+Comment créer une annonce ?,sell
+je voudrais acheter télévision,product_search
+n7eb casque,product_search
+Allo,greeting
+لاباس عليك,greeting
+وصلني منتج مكسور,warranty
+je recherche casque,product_search
+nheb nchri jean,product_search
+je veux bague,product_search
+azerty,fallback
+avez-vous raquette de tennis ?,product_search
+iphone rkhis,product_search
+نحب نبيع تلفوني,sell
+y a-t-il chemise disponible ?,product_search
+Transférez-moi à un conseiller,human
+friteuse,product_search
+Contactez-moi s'il vous plaît,human
+نحب برفان,product_search
+je voudrais acheter appareil photo,product_search
+نحوس على ساك,product_search
+avez-vous sac ?,product_search
+chhal el livraison,delivery
+3aytouli,human
+نحوس على كاسك,product_search
+voir les nouveautés,product_search
+Merci à vous,thanks
+el sel3a wsletni mkasra,warranty
+كيف أضع منتجا للبيع,sell
+الدفع عند التسليم ممكن,payment
+9adech el tawsil lel dar,delivery
+وقتاش رمضان,fallback
+سماعات أقل من 800 دينار,product_search
+فما كوزينة,product_search
+prix haltères,product_search
+bracelet budget 150,product_search
+Merci énormément,thanks
+شنوة فكرة الموقع,how
+vous avez ceinture ?,product_search
+السلعة ما تخدمش,warranty
+livre en bon état,product_search
+Comment ça marche ?,how
+ceinture budget 300,product_search
+kifech ncommandi,how
+Puis-je retourner un article ?,warranty
+nla9ik ba3d,bye
+avez-vous montre connectée ?,product_search
+أريد كمبيوتر,product_search
+مرسي برشا,thanks
+أريد التحدث إلى مستشار,human
+montre à moins de 1500 dt,product_search
+Excellent merci,thanks
+Comment puis-je payer ?,payment
+Je préfère parler à un humain,human
+Comment acheter un article ?,how
+n7eb laptop,product_search
+avez-vous chaise ?,product_search
+هل يمكنني استلام الطلب من المتجر,delivery
+Je vous quitte au revoir,bye
+طابعة أقل من 150 دينار,product_search
+prix ordinateur portable,product_search
+Comment échanger un produit ?,warranty
+مكنسة,product_search
+Traduis ce mot en anglais,fallback
+وقتاش نخلص,payment
+L'article ne marche pas,warranty
+nheb nchri ordi,product_search
+hahaha,fallback
+شنيا الجديد,product_search
+vous avez sèche-cheveux ?,product_search
+Combien coûte la livraison ?,delivery
+blouse en soie,product_search
+هل يمكن الدفع عند الاستلام,payment
+t-shirt moins de 1000 dinars,product_search
+كمبيوتر محمول رخيص,product_search
+مساء الخير,greeting
+Peut-on payer en plusieurs fois ?,payment
+Politique de retour,warranty
+je voudrais acheter montre,product_search
+9adech el sa3a,fallback
+werini chargeur,product_search
+chaise,product_search
+Livrez-vous à Sfax ?,delivery
+توصلو لجربة,delivery
+imprimante à moins de 200 dt,product_search
+9adech el khlas,payment
+je cherche rideaux,product_search
+هل لديكم لابتوب,product_search
+نحوس على كوزينة,product_search
+ceinture comme neuf,product_search
+avez-vous t-shirt ?,product_search
+Comment commander ?,how
+wa9tech el match,fallback
+هلا والله,greeting
+enceinte bluetooth à moins de 100 dt,product_search
+dernières annonces,product_search
+كيف حالك,fallback
+vous avez iphone ?,product_search
+نحوس على تليفون سامسونغ,product_search
+يعطيك الصحة,thanks
+fama ecouteurs,product_search
+Quelqu'un peut me rappeler ?,human
+وينو الكوموند متاعي,tracking
+clavier mécanique pas cher,product_search
+Ma commande est bloquée,tracking
+bottes en bon état,product_search
+Quel est l'état des articles ?,warranty
+Quand vais-je recevoir mon colis ?,delivery
+rasoir,product_search
+كمبيوتر رخيص,product_search
+nkhalles ki yousel el colis,payment
+sèche-cheveux budget 50,product_search
+baskets running,product_search
+Livraison gratuite ?,delivery
+chemise comme neuf,product_search
+A bientôt,bye
+montrez-moi ballon de football,product_search
+smartphone budget 100,product_search
+nhawes 3la kompiutar,product_search
+marhba bik,greeting
+نحوس على برفان,product_search
+الى اللقاء شكرا,bye
+نحب نحكي مع مستشار,human
+شامبو,product_search
+شنوة حالة السلعة,warranty
+ok behi,fallback
+chnowa 3andkom telifounet,product_search
+n7eb nkalem service client,human
+Bonsoir madame,greeting
+Comment créer un compte client ?,how
+نحب نشري جاكيت,product_search
+أريد سماعات,product_search
+Thank you,thanks
+nbi3 produit,sell
+Comment ajouter au panier ?,how
+شكرا,thanks
+كيفاش ندفع,payment
+tu es nul,fallback
+ouiii,fallback
+Super merci,thanks
+كيفاش يخدم الموقع هذا,how
+Je m'ennuie,fallback
+شاحن,product_search
+أرني حذاء,product_search
+كريم أقل من 2000 دينار,product_search
+هل التوصيل مجاني,delivery
+Bonjour madame,greeting
+kifech nnshor annonce,sell
+أريد شراء سماعات,product_search
+je veux escarpins,product_search
+ما هي جودة المنتجات المستعملة,warranty
+parfum moins de 2000 dinars,product_search
+hmm behi,fallback
+إلى لقاء قريب,bye
+3andkom service apres vente,warranty
+y a-t-il enceinte bluetooth disponible ?,product_search
+أريد شراء جينز,product_search
+fama garantie,warranty
+عيشك,thanks
+el livraison blech,delivery
+Je veux vendre mes affaires d'occasion,sell
+win wsel el commande,tracking
+D'accord merci,thanks
+3andkom ecouteurs,product_search
+je veux crème hydratante,product_search
+Comment mettre mon téléphone en vente ?,sell
+macbook,product_search

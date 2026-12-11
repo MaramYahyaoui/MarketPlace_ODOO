@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="res_partner_form_marketplace" model="ir.ui.view">
+    <field name="name">res.partner.form.marketplace</field>
+    <field name="model">res.partner</field>
+    <field name="inherit_id" ref="base.view_partner_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//div[@name='button_box']" position="inside">
+        <button name="action_view_supplier_products" type="object" class="oe_stat_button" icon="fa-tags"
+                invisible="not is_marketplace_supplier">
+          <field name="supplier_product_count" widget="statinfo" string="Annonces"/>
+        </button>
+      </xpath>
+      <xpath expr="//notebook" position="inside">
+        <page string="Marketplace" name="marketplace">
+          <group>
+            <group>
+              <field name="is_marketplace_supplier"/>
+              <field name="supplier_commission" invisible="not is_marketplace_supplier"/>
+            </group>
+          </group>
+        </page>
+      </xpath>
+    </field>
+  </record>
+
+  <record id="action_marketplace_suppliers" model="ir.actions.act_window">
+    <field name="name">Fournisseurs</field>
+    <field name="res_model">res.partner</field>
+    <field name="view_mode">list,form</field>
+    <field name="domain">[('is_marketplace_supplier', '=', True)]</field>
+    <field name="context">{'default_is_marketplace_supplier': True, 'default_company_type': 'company'}</field>
+  </record>
+</odoo>

@@ -1,0 +1,36 @@
+CHATBOT SECONDE VIE - MODELE D'INTENTIONS ENTRAINE
+===================================================
+
+Fichiers
+  base_phrases.csv   phrases d'entrainement ecrites a la main (message,intent) -> a agrandir
+  test_manual.csv    phrases de test independantes (jamais utilisees pour entrainer)
+  train.py           entraine le modele, affiche l'accuracy, ecrit intent_model.json
+  intent_ml.py       moteur d'inference en Python pur (aucune librairie a installer dans Odoo)
+  eval_chatbot.py    evalue le chatbot du module (accuracy) en ligne de commande
+  odoo_module/controllers/   les 3 fichiers a copier dans le module Odoo
+
+1) ENTRAINER (cmd)
+     cd C:\chatbot_ml
+     pip install scikit-learn pandas
+     python train.py
+   -> affiche l'accuracy et ecrit intent_model.json
+   Pour ecrire aussi le modele dans le module Odoo :
+     python train.py --export C:\odoo_custom\second_hand_marketplace\controllers
+   Pour discuter avec le modele :  python train.py --chat
+
+2) REMPLACER LE CHATBOT DANS ODOO
+   Copier dans C:\odoo_custom\second_hand_marketplace\controllers\ :
+     chatbot.py   (remplace l'ancien : memes reponses, mais utilise le modele)
+     intent_ml.py
+     intent_model.json
+   Puis redemarrer le serveur Odoo (pas besoin de mettre a jour le module).
+
+3) EVALUER (cmd, depuis le dossier du module)
+     cd C:\odoo_custom\second_hand_marketplace
+     python eval_chatbot.py --module . --csv C:\chatbot_ml\test_manual.csv
+
+4) AMELIORER
+   Ajouter des phrases dans base_phrases.csv (colonnes message,intent), puis relancer
+   python train.py --export ... et redemarrer Odoo.
+   Intentions : greeting thanks bye delivery payment warranty how sell tracking human
+                product_search fallback

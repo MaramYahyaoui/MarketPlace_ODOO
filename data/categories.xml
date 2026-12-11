@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+  <record id="cat_1" model="product.category">
+    <field name="name">Electronics</field>
+    <field name="parent_id" ref="product.product_category_all"/>
+  </record>
+  <record id="pcat_1" model="product.public.category">
+    <field name="name">Electronics</field>
+    <field name="sequence">10</field>
+  </record>
+  <record id="cat_2" model="product.category">
+    <field name="name">Smartphones</field>
+    <field name="parent_id" ref="cat_1"/>
+  </record>
+  <record id="pcat_2" model="product.public.category">
+    <field name="name">Smartphones</field>
+    <field name="sequence">20</field>
+    <field name="parent_id" ref="pcat_1"/>
+  </record>
+  <record id="cat_3" model="product.category">
+    <field name="name">Laptops</field>
+    <field name="parent_id" ref="cat_1"/>
+  </record>
+  <record id="pcat_3" model="product.public.category">
+    <field name="name">Laptops</field>
+    <field name="sequence">30</field>
+    <field name="parent_id" ref="pcat_1"/>
+  </record>
+  <record id="cat_4" model="product.category">
+    <field name="name">Accessories</field>
+    <field name="parent_id" ref="cat_1"/>
+  </record>
+  <record id="pcat_4" model="product.public.category">
+    <field name="name">Accessories</field>
+    <field name="sequence">40</field>
+    <field name="parent_id" ref="pcat_1"/>
+  </record>
+  <record id="cat_5" model="product.category">
+    <field name="name">Fashion</field>
+    <field name="parent_id" ref="product.product_category_all"/>
+  </record>
+  <record id="pcat_5" model="product.public.category">
+    <field name="name">Fashion</field>
+    <field name="sequence">50</field>
+  </record>
+  <record id="cat_6" model="product.category">
+    <field name="name">Men</field>
+    <field name="parent_id" ref="cat_5"/>
+  </record>
+  <record id="pcat_6" model="product.public.category">
+    <field name="name">Men</field>
+    <field name="sequence">60</field>
+    <field name="parent_id" ref="pcat_5"/>
+  </record>
+  <record id="cat_7" model="product.category">
+    <field name="name">Women</field>
+    <field name="parent_id" ref="cat_5"/>
+  </record>
+  <record id="pcat_7" model="product.public.category">
+    <field name="name">Women</field>
+    <field name="sequence">70</field>
+    <field name="parent_id" ref="pcat_5"/>
+  </record>
+  <record id="cat_8" model="product.category">
+    <field name="name">Home &amp; Kitchen</field>
+    <field name="parent_id" ref="product.product_category_all"/>
+  </record>
+  <record id="pcat_8" model="product.public.category">
+    <field name="name">Home &amp; Kitchen</field>
+    <field name="sequence">80</field>
+  </record>
+  <record id="cat_9" model="product.category">
+    <field name="name">Beauty</field>
+    <field name="parent_id" ref="product.product_category_all"/>
+  </record>
+  <record id="pcat_9" model="product.public.category">
+    <field name="name">Beauty</field>
+    <field name="sequence">90</field>
+  </record>
+  <record id="cat_10" model="product.category">
+    <field name="name">Sports</field>
+    <field name="parent_id" ref="product.product_category_all"/>
+  </record>
+  <record id="pcat_10" model="product.public.category">
+    <field name="name">Sports</field>
+    <field name="sequence">100</field>
+  </record>
+</odoo>

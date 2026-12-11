@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+  <!-- Polices du site -->
+  <template id="layout_fonts" inherit_id="website.layout" name="Seconde Vie - Polices">
+    <xpath expr="//head" position="inside">
+      <link rel="preconnect" href="https://fonts.googleapis.com"/>
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Figtree:wght@400;500;700&amp;family=Noto+Sans+Arabic:wght@400;700&amp;display=swap"/>
+    </xpath>
+  </template>
+
+  <!-- ================= Carte produit réutilisable ================= -->
+  <template id="sv_product_card" name="Seconde Vie - Carte produit">
+    <a t-att-href="p.website_url" class="sv-card text-decoration-none">
+      <div class="sv-card__media">
+        <img t-att-src="'/web/image/product.template/%s/image_512' % p.id" t-att-alt="p.name" loading="lazy"/>
+        <span t-attf-class="sv-chip sv-chip--#{p.condition}" t-out="p.condition_label"/>
+        <span t-if="p.sv_stock_status == 'out'" class="sv-sold">Rupture de stock</span>
+      </div>
+      <div class="sv-card__body">
+        <h3 class="sv-card__title" t-out="p.name"/>
+        <div class="sv-card__price">
+          <strong t-out="p.list_price" t-options="{'widget': 'monetary', 'display_currency': p.currency_id}"/>
+          <s t-if="p.compare_list_price &gt; p.list_price" class="sv-old"
+             t-out="p.compare_list_price" t-options="{'widget': 'monetary', 'display_currency': p.currency_id}"/>
+          <span t-if="p.savings_percent" class="sv-save">-<t t-out="p.savings_percent"/>%</span>
+        </div>
+        <div t-attf-class="sv-stock sv-stock--#{p.sv_stock_status} mt-1">
+          <t t-if="p.sv_stock_status == 'out'">Rupture de stock</t>
+          <t t-elif="p.sv_stock_status == 'low'">Plus que <t t-out="p.sv_stock_qty"/> en stock</t>
+          <t t-else="">En stock</t>
+        </div>
+      </div>
+    </a>
+  </template>
+
+  <!-- ================= Page d'accueil ================= -->
+  <template id="homepage" name="Seconde Vie - Accueil">
+    <t t-call="website.layout">
+      <t t-set="additional_title">Seconde Vie - Articles d'occasion en Tunisie</t>
+      <t t-set="pageName" t-value="'sv_home'"/>
+      <div id="wrap" class="oe_structure sv-home">
+
+        <!-- Hero -->
+        <section class="sv-hero">
+          <div class="container">
+            <div class="row align-items-center gy-5">
+              <div class="col-lg-6">
+                <h1 class="sv-hero__title">Ce qui a servi une fois peut servir encore.</h1>
+                <p class="sv-hero__lead">Smartphones, laptops, mode et maison d'occasion. Chaque annonce est validée par notre équipe avant d'être publiée, et livrée partout en Tunisie.</p>
+                <form action="/shop" method="get" class="sv-search" role="search">
+                  <input type="search" name="search" class="sv-search__input" placeholder="Cherchez un iPhone, un laptop, une robe…" aria-label="Rechercher un article"/>
+                  <button type="submit" class="sv-btn sv-btn--primary">Rechercher</button>
+                </form>
+                <div class="sv-hero__links">
+                  <a href="/shop" class="sv-link">Parcourir la boutique</a>
+                  <a href="/devenir-fournisseur" class="sv-link">Vendre mes articles</a>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="sv-tags" t-if="hero_products">
+                  <t t-foreach="hero_products" t-as="p">
+                    <a t-att-href="p.website_url" t-attf-class="sv-tag sv-tag--#{p_index} text-decoration-none">
+                      <span class="sv-tag__hole"/>
+                      <img t-att-src="'/web/image/product.template/%s/image_256' % p.id" t-att-alt="p.name"/>
+                      <span class="sv-tag__info">
+                        <span class="sv-tag__name" t-out="p.name"/>
+                        <span t-attf-class="sv-chip sv-chip--#{p.condition}" t-out="p.condition_label"/>
+                        <span class="sv-tag__price">
+                          <strong t-out="p.list_price" t-options="{'widget': 'monetary', 'display_currency': p.currency_id}"/>
+                          <s t-if="p.compare_list_price &gt; p.list_price" t-out="p.compare_list_price" t-options="{'widget': 'monetary', 'display_currency': p.currency_id}"/>
+                        </span>
+                      </span>
+                    </a>
+                  </t>
+                </div>
+                <div class="sv-tags sv-tags--empty" t-else="">
+                  <div class="sv-tag sv-tag--0"><span class="sv-tag__hole"/><span class="sv-tag__info"><span class="sv-tag__name">Votre prochaine trouvaille</span></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Réassurance -->
+        <section class="sv-trust">
+          <div class="container">
+            <ul class="sv-trust__list">
+              <li><i class="fa fa-check-circle"/> Annonces validées avant publication</li>
+              <li><i class="fa fa-shield"/> Garantie indiquée sur chaque article</li>
+              <li><i class="fa fa-truck"/> Livraison dans toute la Tunisie</li>
+              <li><i class="fa fa-tags"/> <t t-out="product_count"/> articles chez <t t-out="supplier_count"/> fournisseurs</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Catégories -->
+        <section class="sv-section" t-if="categories">
+          <div class="container">
+            <h2 class="sv-h2">Explorer par catégorie</h2>
+            <div class="sv-cats">
+              <t t-foreach="categories" t-as="c">
+                <a t-att-href="'/shop?category=%s' % c['cat'].id" class="sv-cat text-decoration-none">
+                  <span class="sv-cat__name" t-out="c['cat'].name"/>
+                  <span class="sv-cat__count"><t t-out="c['count']"/> articles</span>
+                </a>
+              </t>
+            </div>
+          </div>
+        </section>
+
+        <!-- Nouveautés -->
+        <section class="sv-section" t-if="new_arrivals">
+          <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-2">
+              <h2 class="sv-h2 mb-0">Derniers arrivages</h2>
+              <a href="/shop" class="sv-link">Voir toute la boutique</a>
+            </div>
+            <div class="row g-3 g-lg-4">
+              <t t-foreach="new_arrivals" t-as="p">
+                <div class="col-6 col-md-4 col-lg-3"><t t-call="second_hand_marketplace.sv_product_card"/></div>
+              </t>
+            </div>
+          </div>
+        </section>
+
+        <!-- Comment ça marche -->
+        <section class="sv-section sv-steps">
+          <div class="container">
+            <h2 class="sv-h2">Acheter en trois étapes</h2>
+            <ol class="sv-steps__list">
+              <li><h3>Choisissez</h3><p>Chaque fiche indique l'état de l'article, sa garantie et le fournisseur qui le vend.</p></li>
+              <li><h3>Commandez</h3><p>Ajoutez au panier, choisissez votre livraison et payez depuis le site.</p></li>
+              <li><h3>Recevez</h3>
+                <p>
+                  <t t-foreach="carriers" t-as="car">
+                    <t t-out="car.name"/> (<t t-if="car.fixed_price" t-out="car.fixed_price" t-options="{'widget': 'monetary', 'display_currency': car.currency_id}"/><t t-else="">gratuit</t>)<t t-if="not car_last">, </t>
+                  </t>
+                </p>
+              </li>
+            </ol>
+            <a href="/comment-ca-marche" class="sv-link">Tout savoir sur l'état, la garantie et la livraison</a>
+          </div>
+        </section>
+
+        <!-- Fournisseurs -->
+        <section class="sv-supplier-band">
+          <div class="container">
+            <div class="row align-items-center gy-3">
+              <div class="col-lg-8">
+                <h2 class="sv-h2 text-white">Vous avez des articles à vendre ?</h2>
+                <p class="mb-0">Devenez fournisseur : publiez vos annonces, suivez vos ventes et vos revenus depuis votre espace dédié.</p>
+              </div>
+              <div class="col-lg-4 text-lg-end">
+                <a href="/devenir-fournisseur" class="sv-btn sv-btn--accent">Devenir fournisseur</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </t>
+  </template>
+
+  <!-- ================= Comment ça marche ================= -->
+  <template id="how_it_works" name="Seconde Vie - Comment ça marche">
+    <t t-call="website.layout">
+      <t t-set="additional_title">Comment ça marche</t>
+      <div id="wrap" class="oe_structure sv-page">
+        <section class="sv-page__head"><div class="container">
+          <h1 class="sv-page__title">Comment ça marche</h1>
+          <p class="sv-page__lead">Acheter ou vendre un article d'occasion, sans mauvaise surprise.</p>
+        </div></section>
+
+        <section class="sv-section"><div class="container">
+          <div class="row gy-5">
+            <div class="col-lg-6">
+              <h2 class="sv-h2">Vous achetez</h2>
+              <ol class="sv-list">
+                <li>Parcourez la boutique ou posez une question au chatbot.</li>
+                <li>Ouvrez une fiche : état, garantie et prix neuf de référence y sont indiqués.</li>
+                <li>Ajoutez au panier, choisissez la livraison, puis payez.</li>
+                <li>Suivez votre commande depuis votre compte.</li>
+              </ol>
+            </div>
+            <div class="col-lg-6">
+              <h2 class="sv-h2">Vous vendez</h2>
+              <ol class="sv-list">
+                <li>Envoyez votre candidature fournisseur.</li>
+                <li>Notre équipe crée votre compte fournisseur.</li>
+                <li>Vous publiez vos annonces ; notre équipe les valide avant mise en ligne.</li>
+                <li>Vous suivez vos ventes, la commission et votre net dans votre espace.</li>
+              </ol>
+              <a href="/devenir-fournisseur" class="sv-btn sv-btn--primary mt-2">Devenir fournisseur</a>
+            </div>
+          </div>
+        </div></section>
+
+        <section class="sv-section sv-section--tint"><div class="container">
+          <h2 class="sv-h2">Les états de nos articles</h2>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-3"><span class="sv-chip sv-chip--like_new">Comme neuf</span><p class="mt-2">Aucune trace d'usage visible, souvent avec son emballage.</p></div>
+            <div class="col-md-6 col-lg-3"><span class="sv-chip sv-chip--very_good">Très bon état</span><p class="mt-2">Très légères traces d'usage, fonctionne parfaitement.</p></div>
+            <div class="col-md-6 col-lg-3"><span class="sv-chip sv-chip--good">Bon état</span><p class="mt-2">Traces d'usage visibles, fonctionne parfaitement.</p></div>
+            <div class="col-md-6 col-lg-3"><span class="sv-chip sv-chip--fair">État correct</span><p class="mt-2">Marques d'usage marquées, le prix en tient compte.</p></div>
+          </div>
+        </div></section>
+
+        <section class="sv-section"><div class="container">
+          <h2 class="sv-h2">Livraison</h2>
+          <div class="table-responsive">
+            <table class="table sv-table">
+              <thead><tr><th>Mode</th><th class="text-end">Tarif</th></tr></thead>
+              <tbody>
+                <tr t-foreach="carriers" t-as="car">
+                  <td t-out="car.name"/>
+                  <td class="text-end">
+                    <t t-if="car.fixed_price" t-out="car.fixed_price" t-options="{'widget': 'monetary', 'display_currency': car.currency_id}"/>
+                    <t t-else="">Gratuit</t>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div></section>
+      </div>
+    </t>
+  </template>
+
+  <!-- ================= Devenir fournisseur ================= -->
+  <template id="supplier_apply" name="Seconde Vie - Devenir fournisseur">
+    <t t-call="website.layout">
+      <t t-set="additional_title">Devenir fournisseur</t>
+      <div id="wrap" class="oe_structure sv-page">
+        <section class="sv-page__head"><div class="container">
+          <h1 class="sv-page__title">Vendez vos articles d'occasion</h1>
+          <p class="sv-page__lead">Présentez-vous : nous créons votre compte fournisseur et vous rappelons.</p>
+        </div></section>
+        <section class="sv-section"><div class="container">
+          <div class="row"><div class="col-lg-7">
+            <div t-if="sent" class="alert alert-success" role="status">Candidature envoyée. Notre équipe vous contactera très bientôt.</div>
+            <div t-if="error" class="alert alert-danger" role="alert" t-out="error"/>
+            <form t-if="not sent" action="/devenir-fournisseur/envoyer" method="post" class="sv-form">
+              <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="sv_name">Votre nom</label>
+                  <input id="sv_name" type="text" name="name" class="form-control" required="required" t-att-value="form and form.get('name')"/>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="sv_company">Boutique ou société (facultatif)</label>
+                  <input id="sv_company" type="text" name="company" class="form-control" t-att-value="form and form.get('company')"/>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="sv_phone">Téléphone</label>
+                  <input id="sv_phone" type="tel" name="phone" class="form-control" t-att-value="form and form.get('phone')"/>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="sv_email">Email</label>
+                  <input id="sv_email" type="email" name="email" class="form-control" t-att-value="form and form.get('email')"/>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="sv_city">Ville</label>
+                  <input id="sv_city" type="text" name="city" class="form-control" t-att-value="form and form.get('city')"/>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="sv_products">Que souhaitez-vous vendre ?</label>
+                  <input id="sv_products" type="text" name="products" class="form-control" placeholder="Smartphones, vêtements, électroménager…" t-att-value="form and form.get('products')"/>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="sv_message">Message (facultatif)</label>
+                  <textarea id="sv_message" name="message" rows="4" class="form-control"><t t-out="form and form.get('message')"/></textarea>
+                </div>
+                <div class="col-12"><button type="submit" class="sv-btn sv-btn--primary">Envoyer ma candidature</button></div>
+              </div>
+            </form>
+          </div></div>
+        </div></section>
+      </div>
+    </t>
+  </template>
+
+  <!-- ================= Stock : grille de la boutique (/shop) ================= -->
+  <template id="products_item_stock" inherit_id="website_sale.products_item" name="Seconde Vie - Stock sur la grille">
+    <xpath expr="//div[hasclass('o_wsale_product_information_text')]" position="after">
+      <div t-attf-class="sv-stock sv-stock--#{product.sv_stock_status} mb-2">
+        <t t-if="product.sv_stock_status == 'out'">Rupture de stock</t>
+        <t t-elif="product.sv_stock_status == 'low'">Plus que <t t-out="product.sv_stock_qty"/> en stock</t>
+        <t t-else="">En stock<t t-if="product.is_storable"> (<t t-out="product.sv_stock_qty"/>)</t></t>
+      </div>
+    </xpath>
+  </template>
+
+  <!-- ================= Stock : fiche produit (le message de rupture vient d'Odoo) ================= -->
+  <template id="product_stock_info" inherit_id="website_sale.product" name="Seconde Vie - Stock sur la fiche">
+    <xpath expr="//div[@id='o_wsale_cta_wrapper']" position="before">
+      <div t-if="product.sv_stock_status != 'out'" t-attf-class="sv-stock sv-stock--#{product.sv_stock_status} mb-3">
+        <t t-if="product.sv_stock_status == 'low'">Stock limité : plus que <t t-out="product.sv_stock_qty"/> disponible(s)</t>
+        <t t-else="">En stock<t t-if="product.is_storable"> : <t t-out="product.sv_stock_qty"/> disponible(s)</t></t>
+      </div>
+    </xpath>
+  </template>
+
+  <!-- ================= Fiche produit : bloc occasion ================= -->
+  <template id="product_occasion_info" inherit_id="website_sale.product" name="Seconde Vie - Fiche occasion">
+    <xpath expr="//section[@id='product_detail']" position="after">
+      <section class="container sv-occasion" t-if="product.supplier_id">
+        <div class="sv-occasion__box">
+          <h2 class="sv-h3">Fiche occasion</h2>
+          <dl class="sv-occasion__grid">
+            <div><dt>État</dt><dd><span t-attf-class="sv-chip sv-chip--#{product.condition}" t-out="product.condition_label"/></dd></div>
+            <div><dt>Garantie</dt><dd><t t-if="product.warranty_months"><t t-out="product.warranty_months"/> mois</t><t t-else="">Sans garantie</t></dd></div>
+            <div><dt>Vendu par</dt><dd t-out="product.sudo().supplier_id.name"/></div>
+            <div t-if="product.compare_list_price &gt; product.list_price"><dt>Prix neuf de référence</dt>
+              <dd><s t-out="product.compare_list_price" t-options="{'widget': 'monetary', 'display_currency': product.currency_id}"/>
+                  <span class="sv-save ms-2">-<t t-out="product.savings_percent"/>%</span></dd></div>
+          </dl>
+          <a href="/comment-ca-marche" class="sv-link">Comprendre les états et la garantie</a>
+        </div>
+      </section>
+    </xpath>
+  </template>
+</odoo>

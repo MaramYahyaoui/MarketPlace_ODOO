@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+  <!-- ATTENTION : comptes de démonstration. Changez ces mots de passe avant la mise en production. -->
+
+  <!-- ADMIN marketplace -->
+  <record id="user_marketplace_admin" model="res.users">
+    <field name="name">Admin Marketplace</field>
+    <field name="login">admin@secondevie.tn</field>
+    <field name="email">admin@secondevie.tn</field>
+    <field name="password">Admin#SecondeVie18</field>
+    <field name="groups_id" eval="[(6, 0, [
+      ref('group_marketplace_admin'), ref('base.group_user'), ref('sales_team.group_sale_manager'),
+      ref('stock.group_stock_manager'), ref('website.group_website_designer'), ref('base.group_partner_manager')])]"/>
+  </record>
+
+  <!-- FOURNISSEURS (utilisateurs portail rattachés à leur société fournisseur) -->
+  <record id="user_supplier_1" model="res.users">
+    <field name="partner_id" ref="supplier_1"/>
+    <field name="login">fournisseur1@secondevie.tn</field>
+    <field name="password">Fournisseur#1Tech</field>
+    <field name="groups_id" eval="[(6, 0, [ref('base.group_portal'), ref('group_marketplace_supplier')])]"/>
+  </record>
+  <record id="user_supplier_2" model="res.users">
+    <field name="partner_id" ref="supplier_2"/>
+    <field name="login">fournisseur2@secondevie.tn</field>
+    <field name="password">Fournisseur#2Mode</field>
+    <field name="groups_id" eval="[(6, 0, [ref('base.group_portal'), ref('group_marketplace_supplier')])]"/>
+  </record>
+  <record id="user_supplier_3" model="res.users">
+    <field name="partner_id" ref="supplier_3"/>
+    <field name="login">fournisseur3@secondevie.tn</field>
+    <field name="password">Fournisseur#3Maison</field>
+    <field name="groups_id" eval="[(6, 0, [ref('base.group_portal'), ref('group_marketplace_supplier')])]"/>
+  </record>
+  <record id="user_supplier_4" model="res.users">
+    <field name="partner_id" ref="supplier_4"/>
+    <field name="login">fournisseur4@secondevie.tn</field>
+    <field name="password">Fournisseur#4Sport</field>
+    <field name="groups_id" eval="[(6, 0, [ref('base.group_portal'), ref('group_marketplace_supplier')])]"/>
+  </record>
+
+  <!-- CLIENT de démonstration (portail) : partner_1 du dataset -->
+  <record id="user_customer_demo" model="res.users">
+    <field name="partner_id" ref="partner_1"/>
+    <field name="login">client@secondevie.tn</field>
+    <field name="password">Client#SecondeVie18</field>
+    <field name="groups_id" eval="[(6, 0, [ref('base.group_portal')])]"/>
+  </record>
+</odoo>

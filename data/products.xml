@@ -1,0 +1,861 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+  <record id="product_1" model="product.template">
+    <field name="name">Smartphone Galaxy A15</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0001</field>
+    <field name="list_price">650.0</field>
+    <field name="standard_price">406.51</field>
+    <field name="compare_list_price">810</field>
+    <field name="description_sale">Smartphone Galaxy A15 d'occasion, comme neuf. Garantie 6 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_2"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_2')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">6</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_1.png"/>
+  </record>
+  <record id="product_2" model="product.template">
+    <field name="name">Smartphone Redmi Note 13</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0002</field>
+    <field name="list_price">580.0</field>
+    <field name="standard_price">412.28</field>
+    <field name="compare_list_price">870</field>
+    <field name="description_sale">Smartphone Redmi Note 13 d'occasion, bon état. Garantie 6 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_2"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_2')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">good</field>
+    <field name="warranty_months">6</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_2.png"/>
+  </record>
+  <record id="product_3" model="product.template">
+    <field name="name">iPhone 13 128GB</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0003</field>
+    <field name="list_price">2300.0</field>
+    <field name="standard_price">1282.91</field>
+    <field name="compare_list_price">3105</field>
+    <field name="description_sale">iPhone 13 128GB d'occasion, très bon état. Garantie 6 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_2"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_2')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">very_good</field>
+    <field name="warranty_months">6</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_3.png"/>
+  </record>
+  <record id="product_4" model="product.template">
+    <field name="name">Smartphone Infinix Hot 40</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0004</field>
+    <field name="list_price">420.0</field>
+    <field name="standard_price">335.85</field>
+    <field name="compare_list_price">525</field>
+    <field name="description_sale">Smartphone Infinix Hot 40 d'occasion, comme neuf. Garantie 6 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_2"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_2')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">6</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_4.png"/>
+  </record>
+  <record id="product_5" model="product.template">
+    <field name="name">Smartphone Honor X7b</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0005</field>
+    <field name="list_price">530.0</field>
+    <field name="standard_price">403.77</field>
+    <field name="compare_list_price">715</field>
+    <field name="description_sale">Smartphone Honor X7b d'occasion, très bon état. Garantie 6 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_2"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_2')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">very_good</field>
+    <field name="warranty_months">6</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_5.png"/>
+  </record>
+  <record id="product_6" model="product.template">
+    <field name="name">Laptop HP 15 i5 8GB</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0006</field>
+    <field name="list_price">1850.0</field>
+    <field name="standard_price">1214.65</field>
+    <field name="compare_list_price">2500</field>
+    <field name="description_sale">Laptop HP 15 i5 8GB d'occasion, très bon état. Garantie 6 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_3"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_3')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">very_good</field>
+    <field name="warranty_months">6</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_6.png"/>
+  </record>
+  <record id="product_7" model="product.template">
+    <field name="name">Laptop Lenovo IdeaPad 3</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0007</field>
+    <field name="list_price">1700.0</field>
+    <field name="standard_price">980.88</field>
+    <field name="compare_list_price">2295</field>
+    <field name="description_sale">Laptop Lenovo IdeaPad 3 d'occasion, très bon état. Garantie 6 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_3"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_3')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">very_good</field>
+    <field name="warranty_months">6</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_7.png"/>
+  </record>
+  <record id="product_8" model="product.template">
+    <field name="name">Laptop Asus Vivobook 15</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0008</field>
+    <field name="list_price">1950.0</field>
+    <field name="standard_price">1419.8</field>
+    <field name="compare_list_price">2630</field>
+    <field name="description_sale">Laptop Asus Vivobook 15 d'occasion, très bon état. Garantie 6 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_3"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_3')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">very_good</field>
+    <field name="warranty_months">6</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_8.png"/>
+  </record>
+  <record id="product_9" model="product.template">
+    <field name="name">Laptop Dell Inspiron 14</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0009</field>
+    <field name="list_price">2100.0</field>
+    <field name="standard_price">1387.87</field>
+    <field name="compare_list_price">2625</field>
+    <field name="description_sale">Laptop Dell Inspiron 14 d'occasion, comme neuf. Garantie 6 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_3"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_3')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">6</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_9.png"/>
+  </record>
+  <record id="product_10" model="product.template">
+    <field name="name">MacBook Air M1</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0010</field>
+    <field name="list_price">3200.0</field>
+    <field name="standard_price">2479.41</field>
+    <field name="compare_list_price">4000</field>
+    <field name="description_sale">MacBook Air M1 d'occasion, comme neuf. Garantie 6 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_3"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_3')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">6</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_10.png"/>
+  </record>
+  <record id="product_11" model="product.template">
+    <field name="name">Écouteurs Bluetooth</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0011</field>
+    <field name="list_price">89.0</field>
+    <field name="standard_price">56.12</field>
+    <field name="compare_list_price">135</field>
+    <field name="description_sale">Écouteurs Bluetooth d'occasion, bon état. Garantie 3 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_4"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_4')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">good</field>
+    <field name="warranty_months">3</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_11.png"/>
+  </record>
+  <record id="product_12" model="product.template">
+    <field name="name">Chargeur rapide 25W</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0012</field>
+    <field name="list_price">45.0</field>
+    <field name="standard_price">26.42</field>
+    <field name="compare_list_price">60</field>
+    <field name="description_sale">Chargeur rapide 25W d'occasion, très bon état. Garantie 3 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_4"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_4')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">very_good</field>
+    <field name="warranty_months">3</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_12.png"/>
+  </record>
+  <record id="product_13" model="product.template">
+    <field name="name">Coque de protection</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0013</field>
+    <field name="list_price">19.0</field>
+    <field name="standard_price">11.05</field>
+    <field name="compare_list_price">30</field>
+    <field name="description_sale">Coque de protection d'occasion, bon état. Garantie 3 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_4"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_4')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">good</field>
+    <field name="warranty_months">3</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_13.png"/>
+  </record>
+  <record id="product_14" model="product.template">
+    <field name="name">Souris sans fil</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0014</field>
+    <field name="list_price">35.0</field>
+    <field name="standard_price">24.71</field>
+    <field name="compare_list_price">50</field>
+    <field name="description_sale">Souris sans fil d'occasion, bon état. Garantie 3 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_4"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_4')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">good</field>
+    <field name="warranty_months">3</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_14.png"/>
+  </record>
+  <record id="product_15" model="product.template">
+    <field name="name">Clavier mécanique</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0015</field>
+    <field name="list_price">120.0</field>
+    <field name="standard_price">83.56</field>
+    <field name="compare_list_price">180</field>
+    <field name="description_sale">Clavier mécanique d'occasion, bon état. Garantie 3 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_4"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_4')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">good</field>
+    <field name="warranty_months">3</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_15.png"/>
+  </record>
+  <record id="product_16" model="product.template">
+    <field name="name">Powerbank 20000mAh</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0016</field>
+    <field name="list_price">95.0</field>
+    <field name="standard_price">69.16</field>
+    <field name="compare_list_price">155</field>
+    <field name="description_sale">Powerbank 20000mAh d'occasion, état correct. Garantie 3 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_4"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_4')])]"/>
+    <field name="supplier_id" ref="supplier_1"/>
+    <field name="condition">fair</field>
+    <field name="warranty_months">3</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_16.png"/>
+  </record>
+  <record id="product_17" model="product.template">
+    <field name="name">T-shirt coton homme</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0017</field>
+    <field name="list_price">29.0</field>
+    <field name="standard_price">18.71</field>
+    <field name="compare_list_price">35</field>
+    <field name="description_sale">T-shirt coton homme d'occasion, comme neuf. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_6"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_6')])]"/>
+    <field name="supplier_id" ref="supplier_2"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_17.png"/>
+  </record>
+  <record id="product_18" model="product.template">
+    <field name="name">Jean slim homme</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0018</field>
+    <field name="list_price">89.0</field>
+    <field name="standard_price">62.24</field>
+    <field name="compare_list_price">110</field>
+    <field name="description_sale">Jean slim homme d'occasion, comme neuf. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_6"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_6')])]"/>
+    <field name="supplier_id" ref="supplier_2"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_18.png"/>
+  </record>
+  <record id="product_19" model="product.template">
+    <field name="name">Veste en cuir homme</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0019</field>
+    <field name="list_price">250.0</field>
+    <field name="standard_price">155.93</field>
+    <field name="compare_list_price">375</field>
+    <field name="description_sale">Veste en cuir homme d'occasion, bon état. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_6"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_6')])]"/>
+    <field name="supplier_id" ref="supplier_2"/>
+    <field name="condition">good</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_19.png"/>
+  </record>
+  <record id="product_20" model="product.template">
+    <field name="name">Baskets running homme</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0020</field>
+    <field name="list_price">160.0</field>
+    <field name="standard_price">108.22</field>
+    <field name="compare_list_price">215</field>
+    <field name="description_sale">Baskets running homme d'occasion, très bon état. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_6"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_6')])]"/>
+    <field name="supplier_id" ref="supplier_2"/>
+    <field name="condition">very_good</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_20.png"/>
+  </record>
+  <record id="product_21" model="product.template">
+    <field name="name">Chemise classique</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0021</field>
+    <field name="list_price">75.0</field>
+    <field name="standard_price">49.32</field>
+    <field name="compare_list_price">95</field>
+    <field name="description_sale">Chemise classique d'occasion, comme neuf. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_6"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_6')])]"/>
+    <field name="supplier_id" ref="supplier_2"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_21.png"/>
+  </record>
+  <record id="product_22" model="product.template">
+    <field name="name">Robe d'été</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0022</field>
+    <field name="list_price">95.0</field>
+    <field name="standard_price">71.09</field>
+    <field name="compare_list_price">140</field>
+    <field name="description_sale">Robe d'été d'occasion, bon état. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_7"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_7')])]"/>
+    <field name="supplier_id" ref="supplier_2"/>
+    <field name="condition">good</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_22.png"/>
+  </record>
+  <record id="product_23" model="product.template">
+    <field name="name">Jean taille haute femme</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0023</field>
+    <field name="list_price">85.0</field>
+    <field name="standard_price">49.18</field>
+    <field name="compare_list_price">130</field>
+    <field name="description_sale">Jean taille haute femme d'occasion, bon état. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_7"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_7')])]"/>
+    <field name="supplier_id" ref="supplier_2"/>
+    <field name="condition">good</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_23.png"/>
+  </record>
+  <record id="product_24" model="product.template">
+    <field name="name">Sac à main cuir</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0024</field>
+    <field name="list_price">180.0</field>
+    <field name="standard_price">128.46</field>
+    <field name="compare_list_price">270</field>
+    <field name="description_sale">Sac à main cuir d'occasion, bon état. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_7"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_7')])]"/>
+    <field name="supplier_id" ref="supplier_2"/>
+    <field name="condition">good</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_24.png"/>
+  </record>
+  <record id="product_25" model="product.template">
+    <field name="name">Escarpins noirs</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0025</field>
+    <field name="list_price">130.0</field>
+    <field name="standard_price">100.03</field>
+    <field name="compare_list_price">160</field>
+    <field name="description_sale">Escarpins noirs d'occasion, comme neuf. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_7"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_7')])]"/>
+    <field name="supplier_id" ref="supplier_2"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_25.png"/>
+  </record>
+  <record id="product_26" model="product.template">
+    <field name="name">Blouse en soie</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0026</field>
+    <field name="list_price">110.0</field>
+    <field name="standard_price">75.66</field>
+    <field name="compare_list_price">140</field>
+    <field name="description_sale">Blouse en soie d'occasion, comme neuf. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_7"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_7')])]"/>
+    <field name="supplier_id" ref="supplier_2"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_26.png"/>
+  </record>
+  <record id="product_27" model="product.template">
+    <field name="name">Mixeur 600W</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0027</field>
+    <field name="list_price">120.0</field>
+    <field name="standard_price">91.96</field>
+    <field name="compare_list_price">150</field>
+    <field name="description_sale">Mixeur 600W d'occasion, comme neuf. Garantie 3 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_8"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_8')])]"/>
+    <field name="supplier_id" ref="supplier_3"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">3</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_27.png"/>
+  </record>
+  <record id="product_28" model="product.template">
+    <field name="name">Cafetière électrique</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0028</field>
+    <field name="list_price">150.0</field>
+    <field name="standard_price">98.63</field>
+    <field name="compare_list_price">250</field>
+    <field name="description_sale">Cafetière électrique d'occasion, état correct. Garantie 3 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_8"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_8')])]"/>
+    <field name="supplier_id" ref="supplier_3"/>
+    <field name="condition">fair</field>
+    <field name="warranty_months">3</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_28.png"/>
+  </record>
+  <record id="product_29" model="product.template">
+    <field name="name">Set de casseroles 5 pièces</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0029</field>
+    <field name="list_price">210.0</field>
+    <field name="standard_price">162.12</field>
+    <field name="compare_list_price">260</field>
+    <field name="description_sale">Set de casseroles 5 pièces d'occasion, comme neuf. Garantie 3 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_8"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_8')])]"/>
+    <field name="supplier_id" ref="supplier_3"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">3</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_29.png"/>
+  </record>
+  <record id="product_30" model="product.template">
+    <field name="name">Aspirateur robot</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0030</field>
+    <field name="list_price">690.0</field>
+    <field name="standard_price">450.88</field>
+    <field name="compare_list_price">1035</field>
+    <field name="description_sale">Aspirateur robot d'occasion, bon état. Garantie 3 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_8"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_8')])]"/>
+    <field name="supplier_id" ref="supplier_3"/>
+    <field name="condition">good</field>
+    <field name="warranty_months">3</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_30.png"/>
+  </record>
+  <record id="product_31" model="product.template">
+    <field name="name">Bouilloire inox</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0031</field>
+    <field name="list_price">65.0</field>
+    <field name="standard_price">49.2</field>
+    <field name="compare_list_price">90</field>
+    <field name="description_sale">Bouilloire inox d'occasion, très bon état. Garantie 3 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_8"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_8')])]"/>
+    <field name="supplier_id" ref="supplier_3"/>
+    <field name="condition">very_good</field>
+    <field name="warranty_months">3</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_31.png"/>
+  </record>
+  <record id="product_32" model="product.template">
+    <field name="name">Crème hydratante visage</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0032</field>
+    <field name="list_price">42.0</field>
+    <field name="standard_price">27.29</field>
+    <field name="compare_list_price">50</field>
+    <field name="description_sale">Crème hydratante visage d'occasion, comme neuf. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_9"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_9')])]"/>
+    <field name="supplier_id" ref="supplier_3"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_32.png"/>
+  </record>
+  <record id="product_33" model="product.template">
+    <field name="name">Parfum femme 100ml</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0033</field>
+    <field name="list_price">230.0</field>
+    <field name="standard_price">168.45</field>
+    <field name="compare_list_price">290</field>
+    <field name="description_sale">Parfum femme 100ml d'occasion, comme neuf. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_9"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_9')])]"/>
+    <field name="supplier_id" ref="supplier_3"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_33.png"/>
+  </record>
+  <record id="product_34" model="product.template">
+    <field name="name">Shampoing argan</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0034</field>
+    <field name="list_price">28.0</field>
+    <field name="standard_price">17.59</field>
+    <field name="compare_list_price">35</field>
+    <field name="description_sale">Shampoing argan d'occasion, comme neuf. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_9"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_9')])]"/>
+    <field name="supplier_id" ref="supplier_3"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_34.png"/>
+  </record>
+  <record id="product_35" model="product.template">
+    <field name="name">Kit maquillage</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0035</field>
+    <field name="list_price">110.0</field>
+    <field name="standard_price">69.09</field>
+    <field name="compare_list_price">140</field>
+    <field name="description_sale">Kit maquillage d'occasion, comme neuf. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_9"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_9')])]"/>
+    <field name="supplier_id" ref="supplier_3"/>
+    <field name="condition">like_new</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_35.png"/>
+  </record>
+  <record id="product_36" model="product.template">
+    <field name="name">Tapis de yoga</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0036</field>
+    <field name="list_price">48.0</field>
+    <field name="standard_price">29.46</field>
+    <field name="compare_list_price">65</field>
+    <field name="description_sale">Tapis de yoga d'occasion, très bon état. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_10"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_10')])]"/>
+    <field name="supplier_id" ref="supplier_4"/>
+    <field name="condition">very_good</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_36.png"/>
+  </record>
+  <record id="product_37" model="product.template">
+    <field name="name">Haltères 10kg (paire)</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0037</field>
+    <field name="list_price">95.0</field>
+    <field name="standard_price">74.9</field>
+    <field name="compare_list_price">130</field>
+    <field name="description_sale">Haltères 10kg (paire) d'occasion, très bon état. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_10"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_10')])]"/>
+    <field name="supplier_id" ref="supplier_4"/>
+    <field name="condition">very_good</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_37.png"/>
+  </record>
+  <record id="product_38" model="product.template">
+    <field name="name">Ballon de football</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0038</field>
+    <field name="list_price">55.0</field>
+    <field name="standard_price">39.69</field>
+    <field name="compare_list_price">80</field>
+    <field name="description_sale">Ballon de football d'occasion, bon état. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_10"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_10')])]"/>
+    <field name="supplier_id" ref="supplier_4"/>
+    <field name="condition">good</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_38.png"/>
+  </record>
+  <record id="product_39" model="product.template">
+    <field name="name">Montre sportive connectée</field>
+    <field name="type">consu</field>
+    <field name="is_storable" eval="True"/>
+    <field name="default_code">SKU-0039</field>
+    <field name="list_price">220.0</field>
+    <field name="standard_price">147.08</field>
+    <field name="compare_list_price">295</field>
+    <field name="description_sale">Montre sportive connectée d'occasion, très bon état. Garantie 1 mois. Livraison partout en Tunisie.</field>
+    <field name="categ_id" ref="cat_10"/>
+    <field name="public_categ_ids" eval="[(6, 0, [ref('pcat_10')])]"/>
+    <field name="supplier_id" ref="supplier_4"/>
+    <field name="condition">very_good</field>
+    <field name="warranty_months">1</field>
+    <field name="marketplace_state">approved</field>
+    <field name="sale_ok" eval="True"/>
+    <field name="is_published" eval="True"/>
+    <field name="allow_out_of_stock_order" eval="False"/>
+    <field name="show_availability" eval="False"/>
+    <field name="out_of_stock_message">&lt;p&gt;&lt;strong class="text-danger"&gt;Rupture de stock&lt;/strong&gt;&lt;/p&gt;</field>
+    <field name="image_1920" type="base64" file="second_hand_marketplace/static/src/img/products/product_39.png"/>
+  </record>
+</odoo>

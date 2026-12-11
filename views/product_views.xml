@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <!-- Formulaire produit : onglet Occasion + boutons de validation -->
+  <record id="product_template_form_marketplace" model="ir.ui.view">
+    <field name="name">product.template.form.marketplace</field>
+    <field name="model">product.template</field>
+    <field name="inherit_id" ref="product.product_template_form_view"/>
+    <field name="arch" type="xml">
+      <xpath expr="//header" position="inside">
+        <button name="action_approve" type="object" string="Approuver et publier" class="btn-primary"
+                invisible="marketplace_state not in ('pending', 'refused')"
+                groups="second_hand_marketplace.group_marketplace_admin"/>
+        <button name="action_refuse" type="object" string="Refuser"
+                invisible="marketplace_state != 'pending'"
+                groups="second_hand_marketplace.group_marketplace_admin"/>
+        <field name="marketplace_state" widget="statusbar" statusbar_visible="pending,approved"/>
+      </xpath>
+      <xpath expr="//notebook" position="inside">
+        <page string="Occasion / Marketplace" name="marketplace">
+          <group>
+            <group string="Fiche occasion">
+              <field name="supplier_id" options="{'no_create': True}"/>
+              <field name="condition"/>
+              <field name="warranty_months"/>
+            </group>
+            <group string="Validation">
+              <field name="marketplace_state"/>
+              <field name="refusal_reason" invisible="marketplace_state != 'refused'"/>
+            </group>
+          </group>
+        </page>
+      </xpath>
+    </field>
+  </record>
+
+  <record id="product_template_search_marketplace" model="ir.ui.view">
+    <field name="name">product.template.search.marketplace</field>
+    <field name="model">product.template</field>
+    <field name="inherit_id" ref="product.product_template_search_view"/>
+    <field name="arch" type="xml">
+      <xpath expr="//search" position="inside">
+        <separator/>
+        <filter name="mp_pending" string="À valider" domain="[('marketplace_state', '=', 'pending')]"/>
+        <filter name="mp_approved" string="Approuvées" domain="[('marketplace_state', '=', 'approved')]"/>
+        <filter name="mp_refused" string="Refusées" domain="[('marketplace_state', '=', 'refused')]"/>
+        <field name="supplier_id"/>
+        <group expand="0" string="Regrouper par">
+          <filter name="group_supplier" string="Fournisseur" context="{'group_by': 'supplier_id'}"/>
+          <filter name="group_condition" string="État" context="{'group_by': 'condition'}"/>
+          <filter name="group_mp_state" string="Statut annonce" context="{'group_by': 'marketplace_state'}"/>
+        </group>
+      </xpath>
+    </field>
+  </record>
+
+  <record id="product_template_list_marketplace" model="ir.ui.view">
+    <field name="name">product.template.list.marketplace</field>
+    <field name="model">product.template</field>
+    <field name="arch" type="xml">
+      <list string="Annonces" decoration-warning="marketplace_state == 'pending'"
+            decoration-danger="marketplace_state == 'refused'" decoration-muted="not is_published">
+        <field name="name"/>
+        <field name="supplier_id"/>
+        <field name="categ_id"/>
+        <field name="condition"/>
+        <field name="list_price"/>
+        <field name="qty_available" string="Stock"/>
+        <field name="marketplace_state" widget="badge"
+               decoration-warning="marketplace_state == 'pending'"
+               decoration-success="marketplace_state == 'approved'"
+               decoration-danger="marketplace_state == 'refused'"/>
+        <field name="is_published" string="Publié"/>
+        <button name="action_approve" type="object" string="Approuver" icon="fa-check"
+                invisible="marketplace_state not in ('pending', 'refused')"
+                groups="second_hand_marketplace.group_marketplace_admin"/>
+      </list>
+    </field>
+  </record>
+
+  <record id="action_marketplace_products_pending" model="ir.actions.act_window">
+    <field name="name">Annonces à valider</field>
+    <field name="res_model">product.template</field>
+    <field name="view_mode">list,form</field>
+    <field name="domain">[('marketplace_state', '=', 'pending')]</field>
+    <field name="search_view_id" ref="product.product_template_search_view"/>
+    <field name="help" type="html">
+      <p class="o_view_nocontent_smiling_face">Aucune annonce en attente</p>
+      <p>Les annonces envoyées par les fournisseurs apparaissent ici avant publication.</p>
+    </field>
+  </record>
+  <record id="action_marketplace_products_pending_list" model="ir.actions.act_window.view">
+    <field name="sequence" eval="1"/>
+    <field name="view_mode">list</field>
+    <field name="view_id" ref="product_template_list_marketplace"/>
+    <field name="act_window_id" ref="action_marketplace_products_pending"/>
+  </record>
+
+  <record id="action_marketplace_products_all" model="ir.actions.act_window">
+    <field name="name">Toutes les annonces</field>
+    <field name="res_model">product.template</field>
+    <field name="view_mode">list,form,kanban</field>
+    <field name="context">{'search_default_group_supplier': 1}</field>
+    <field name="search_view_id" ref="product.product_template_search_view"/>
+  </record>
+  <record id="action_marketplace_products_all_list" model="ir.actions.act_window.view">
+    <field name="sequence" eval="1"/>
+    <field name="view_mode">list</field>
+    <field name="view_id" ref="product_template_list_marketplace"/>
+    <field name="act_window_id" ref="action_marketplace_products_all"/>
+  </record>
+
+  <!-- Ventes par fournisseur -->
+  <record id="sale_order_line_list_marketplace" model="ir.ui.view">
+    <field name="name">sale.order.line.list.marketplace</field>
+    <field name="model">sale.order.line</field>
+    <field name="arch" type="xml">
+      <list string="Ventes par fournisseur" create="0" edit="0">
+        <field name="order_id"/>
+        <field name="order_partner_id"/>
+        <field name="product_id"/>
+        <field name="supplier_id"/>
+        <field name="product_uom_qty" sum="Qté"/>
+        <field name="price_subtotal" sum="Total HT"/>
+        <field name="marketplace_commission" sum="Commission"/>
+        <field name="supplier_net" sum="Net fournisseur"/>
+        <field name="state"/>
+        <field name="currency_id" column_invisible="1"/>
+      </list>
+    </field>
+  </record>
+  <record id="sale_order_line_pivot_marketplace" model="ir.ui.view">
+    <field name="name">sale.order.line.pivot.marketplace</field>
+    <field name="model">sale.order.line</field>
+    <field name="arch" type="xml">
+      <pivot string="Ventes par fournisseur">
+        <field name="supplier_id" type="row"/>
+        <field name="price_subtotal" type="measure"/>
+        <field name="marketplace_commission" type="measure"/>
+        <field name="supplier_net" type="measure"/>
+      </pivot>
+    </field>
+  </record>
+  <record id="sale_order_line_search_marketplace" model="ir.ui.view">
+    <field name="name">sale.order.line.search.marketplace</field>
+    <field name="model">sale.order.line</field>
+    <field name="arch" type="xml">
+      <search>
+        <field name="order_id"/>
+        <field name="product_id"/>
+        <field name="supplier_id"/>
+        <filter name="confirmed" string="Commandes confirmées" domain="[('state', '=', 'sale')]"/>
+        <group expand="0" string="Regrouper par">
+          <filter name="by_supplier" string="Fournisseur" context="{'group_by': 'supplier_id'}"/>
+          <filter name="by_product" string="Produit" context="{'group_by': 'product_id'}"/>
+        </group>
+      </search>
+    </field>
+  </record>
+  <record id="action_marketplace_sales" model="ir.actions.act_window">
+    <field name="name">Ventes par fournisseur</field>
+    <field name="res_model">sale.order.line</field>
+    <field name="view_mode">list,pivot</field>
+    <field name="domain">[('supplier_id', '!=', False)]</field>
+    <field name="context">{'search_default_confirmed': 1, 'search_default_by_supplier': 1}</field>
+    <field name="search_view_id" ref="sale_order_line_search_marketplace"/>
+  </record>
+  <record id="action_marketplace_sales_list" model="ir.actions.act_window.view">
+    <field name="sequence" eval="1"/>
+    <field name="view_mode">list</field>
+    <field name="view_id" ref="sale_order_line_list_marketplace"/>
+    <field name="act_window_id" ref="action_marketplace_sales"/>
+  </record>
+  <record id="action_marketplace_sales_pivot" model="ir.actions.act_window.view">
+    <field name="sequence" eval="2"/>
+    <field name="view_mode">pivot</field>
+    <field name="view_id" ref="sale_order_line_pivot_marketplace"/>
+    <field name="act_window_id" ref="action_marketplace_sales"/>
+  </record>
+</odoo>

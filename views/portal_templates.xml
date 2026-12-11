@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+  <!-- Sous-navigation de l'espace fournisseur -->
+  <template id="supplier_nav" name="Seconde Vie - Navigation fournisseur">
+    <nav class="sv-subnav" aria-label="Espace fournisseur">
+      <a href="/my/supplier" t-attf-class="#{'active' if page_name == 'supplier_dashboard' else ''}">Tableau de bord</a>
+      <a href="/my/supplier/products" t-attf-class="#{'active' if page_name == 'supplier_products' else ''}">Mes annonces</a>
+      <a href="/my/supplier/orders" t-attf-class="#{'active' if page_name == 'supplier_orders' else ''}">Mes ventes</a>
+      <a href="/my/account">Mon compte</a>
+      <a href="/my/supplier/products/new" class="sv-btn sv-btn--primary sv-btn--sm ms-auto">Nouvelle annonce</a>
+    </nav>
+  </template>
+
+  <!-- Tableau de bord -->
+  <template id="supplier_dashboard" name="Seconde Vie - Tableau de bord fournisseur">
+    <t t-call="portal.portal_layout">
+      <t t-set="additional_title">Espace fournisseur</t>
+      <div class="sv-portal">
+        <h1 class="sv-h2" t-out="partner.name"/>
+        <t t-call="second_hand_marketplace.supplier_nav"/>
+
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-lg-3"><div class="sv-kpi"><span class="sv-kpi__label">Ventes confirmées</span>
+            <strong t-out="revenue" t-options="{'widget': 'monetary', 'display_currency': currency}"/></div></div>
+          <div class="col-6 col-lg-3"><div class="sv-kpi"><span class="sv-kpi__label">Commission marketplace</span>
+            <strong t-out="commission" t-options="{'widget': 'monetary', 'display_currency': currency}"/></div></div>
+          <div class="col-6 col-lg-3"><div class="sv-kpi sv-kpi--accent"><span class="sv-kpi__label">Net pour vous</span>
+            <strong t-out="net" t-options="{'widget': 'monetary', 'display_currency': currency}"/></div></div>
+          <div class="col-6 col-lg-3"><div class="sv-kpi"><span class="sv-kpi__label">Commandes</span>
+            <strong t-out="orders_count"/></div></div>
+        </div>
+
+        <div class="row g-3 mb-4">
+          <div class="col-md-4"><a class="sv-kpi sv-kpi--link" href="/my/supplier/products?state=approved"><span class="sv-kpi__label">Annonces en ligne</span><strong t-out="counts['approved']"/></a></div>
+          <div class="col-md-4"><a class="sv-kpi sv-kpi--link" href="/my/supplier/products?state=pending"><span class="sv-kpi__label">En attente de validation</span><strong t-out="counts['pending']"/></a></div>
+          <div class="col-md-4"><a class="sv-kpi sv-kpi--link" href="/my/supplier/products?state=refused"><span class="sv-kpi__label">Refusées</span><strong t-out="counts['refused']"/></a></div>
+        </div>
+
+        <div t-if="pending_products" class="alert alert-warning">
+          Certaines annonces ont été refusées. Ouvrez-les pour voir le motif, corrigez-les puis renvoyez-les.
+        </div>
+
+        <h2 class="sv-h3">Dernières ventes</h2>
+        <div t-if="not recent_lines" class="sv-empty">Aucune vente pour le moment. Publiez des annonces pour recevoir vos premières commandes.</div>
+        <div t-else="" class="table-responsive">
+          <table class="table sv-table">
+            <thead><tr><th>Commande</th><th>Article</th><th class="text-end">Qté</th><th class="text-end">Net</th></tr></thead>
+            <tbody>
+              <tr t-foreach="recent_lines" t-as="l">
+                <td t-out="l.order_id.name"/>
+                <td t-out="l.product_id.name"/>
+                <td class="text-end" t-out="int(l.product_uom_qty)"/>
+                <td class="text-end" t-out="l.supplier_net" t-options="{'widget': 'monetary', 'display_currency': l.currency_id}"/>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </t>
+  </template>
+
+  <!-- Liste des annonces -->
+  <template id="supplier_products" name="Seconde Vie - Mes annonces">
+    <t t-call="portal.portal_layout">
+      <t t-set="additional_title">Mes annonces</t>
+      <div class="sv-portal">
+        <h1 class="sv-h2">Mes annonces</h1>
+        <t t-call="second_hand_marketplace.supplier_nav"/>
+        <div t-if="request.params.get('saved')" class="alert alert-success" role="status">Annonce enregistrée. Elle sera en ligne après validation par notre équipe.</div>
+        <div class="sv-filters">
+          <a href="/my/supplier/products" t-attf-class="#{'active' if not state else ''}">Toutes</a>
+          <a href="/my/supplier/products?state=approved" t-attf-class="#{'active' if state == 'approved' else ''}">En ligne</a>
+          <a href="/my/supplier/products?state=pending" t-attf-class="#{'active' if state == 'pending' else ''}">En attente</a>
+          <a href="/my/supplier/products?state=refused" t-attf-class="#{'active' if state == 'refused' else ''}">Refusées</a>
+        </div>
+        <div t-if="not products" class="sv-empty">Aucune annonce ici. <a href="/my/supplier/products/new">Créer ma première annonce</a>.</div>
+        <div t-else="" class="table-responsive">
+          <table class="table sv-table align-middle">
+            <thead><tr><th/><th>Article</th><th>État</th><th class="text-end">Prix</th><th class="text-end">Stock</th><th>Statut</th><th/></tr></thead>
+            <tbody>
+              <tr t-foreach="products" t-as="p">
+                <td style="width:64px"><img t-att-src="'/web/image/product.template/%s/image_128' % p.id" class="sv-thumb" t-att-alt="p.name"/></td>
+                <td><strong t-out="p.name"/><div class="text-muted small" t-out="p.default_code"/></td>
+                <td><span t-attf-class="sv-chip sv-chip--#{p.condition}" t-out="p.condition_label"/></td>
+                <td class="text-end" t-out="p.list_price" t-options="{'widget': 'monetary', 'display_currency': p.currency_id}"/>
+                <td class="text-end"><t t-out="int(p.qty_available)"/><span t-if="p.sv_stock_status == 'out'" class="badge text-bg-danger ms-1">Rupture</span></td>
+                <td>
+                  <span t-if="p.marketplace_state == 'approved'" class="badge text-bg-success">En ligne</span>
+                  <span t-elif="p.marketplace_state == 'pending'" class="badge text-bg-warning">En attente</span>
+                  <span t-elif="p.marketplace_state == 'refused'" class="badge text-bg-danger">Refusée</span>
+                  <span t-else="" class="badge text-bg-secondary">Brouillon</span>
+                  <div t-if="p.marketplace_state == 'refused' and p.refusal_reason" class="small text-danger mt-1" t-out="p.refusal_reason"/>
+                </td>
+                <td class="text-end text-nowrap">
+                  <a t-att-href="'/my/supplier/products/%s/edit' % p.id" class="sv-btn sv-btn--ghost sv-btn--sm">Modifier</a>
+                  <form t-attf-action="/my/supplier/products/#{p.id}/archive" method="post" class="d-inline" onsubmit="return confirm('Retirer cette annonce ?');">
+                    <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                    <button type="submit" class="sv-btn sv-btn--ghost sv-btn--sm">Retirer</button>
+                  </form>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </t>
+  </template>
+
+  <!-- Formulaire annonce -->
+  <template id="supplier_product_form" name="Seconde Vie - Formulaire annonce">
+    <t t-call="portal.portal_layout">
+      <t t-set="additional_title">Annonce</t>
+      <div class="sv-portal">
+        <h1 class="sv-h2"><t t-if="product">Modifier l'annonce</t><t t-else="">Nouvelle annonce</t></h1>
+        <t t-call="second_hand_marketplace.supplier_nav"/>
+        <div t-if="error" class="alert alert-danger" role="alert" t-out="error"/>
+        <div t-if="product and product.marketplace_state == 'refused' and product.refusal_reason" class="alert alert-warning">
+          <strong>Motif du refus :</strong> <t t-out="product.refusal_reason"/>
+        </div>
+        <p class="text-muted">Toute annonce créée ou modifiée est vérifiée par notre équipe avant d'être mise en ligne.</p>
+        <form action="/my/supplier/products/save" method="post" enctype="multipart/form-data" class="sv-form">
+          <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+          <input type="hidden" name="product_id" t-att-value="product and product.id"/>
+          <div class="row g-3">
+            <div class="col-12">
+              <label class="form-label" for="f_name">Nom de l'article</label>
+              <input id="f_name" type="text" name="name" class="form-control" required="required" t-att-value="form.get('name')"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="f_cat">Catégorie</label>
+              <select id="f_cat" name="public_categ_id" class="form-select" required="required">
+                <option value="">Choisir…</option>
+                <t t-foreach="categories" t-as="c">
+                  <option t-att-value="c.id" t-att-selected="'selected' if form.get('public_categ_id') == c.id else None"><t t-out="c.display_name"/></option>
+                </t>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="f_cond">État</label>
+              <select id="f_cond" name="condition" class="form-select" required="required">
+                <t t-foreach="conditions" t-as="cnd">
+                  <option t-att-value="cnd[0]" t-att-selected="'selected' if form.get('condition') == cnd[0] else None" t-out="cnd[1]"/>
+                </t>
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label" for="f_price">Votre prix de vente</label>
+              <input id="f_price" type="number" step="0.001" min="0" name="list_price" class="form-control" required="required" t-att-value="form.get('list_price')"/>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label" for="f_compare">Prix neuf de référence</label>
+              <input id="f_compare" type="number" step="0.001" min="0" name="compare_list_price" class="form-control" t-att-value="form.get('compare_list_price')"/>
+              <div class="form-text">Affiché barré pour montrer l'économie.</div>
+            </div>
+            <div class="col-md-2">
+              <label class="form-label" for="f_qty">Quantité</label>
+              <input id="f_qty" type="number" min="0" step="1" name="qty" class="form-control" t-att-value="form.get('qty')"/>
+            </div>
+            <div class="col-md-2">
+              <label class="form-label" for="f_warr">Garantie (mois)</label>
+              <input id="f_warr" type="number" min="0" step="1" name="warranty_months" class="form-control" t-att-value="form.get('warranty_months')"/>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="f_desc">Description</label>
+              <textarea id="f_desc" name="description_sale" rows="4" class="form-control"><t t-out="form.get('description_sale')"/></textarea>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="f_img">Photo principale (5 Mo maximum)</label>
+              <input id="f_img" type="file" name="image" accept="image/*" class="form-control"/>
+              <img t-if="product" t-att-src="'/web/image/product.template/%s/image_256' % product.id" class="sv-thumb sv-thumb--lg mt-2" alt="Photo actuelle"/>
+            </div>
+            <div class="col-12 d-flex gap-2">
+              <button type="submit" class="sv-btn sv-btn--primary">Envoyer pour validation</button>
+              <a href="/my/supplier/products" class="sv-btn sv-btn--ghost">Annuler</a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </t>
+  </template>
+
+  <!-- Mes ventes -->
+  <template id="supplier_orders" name="Seconde Vie - Mes ventes">
+    <t t-call="portal.portal_layout">
+      <t t-set="additional_title">Mes ventes</t>
+      <div class="sv-portal">
+        <h1 class="sv-h2">Mes ventes</h1>
+        <t t-call="second_hand_marketplace.supplier_nav"/>
+        <div t-if="not lines" class="sv-empty">Aucune vente pour le moment.</div>
+        <div t-else="" class="table-responsive">
+          <table class="table sv-table align-middle">
+            <thead><tr><th>Date</th><th>Commande</th><th>Article</th><th class="text-end">Qté</th><th class="text-end">Montant HT</th><th class="text-end">Commission</th><th class="text-end">Net</th><th>Statut</th></tr></thead>
+            <tbody>
+              <tr t-foreach="lines" t-as="l">
+                <td t-out="l.order_id.date_order" t-options="{'widget': 'date'}"/>
+                <td t-out="l.order_id.name"/>
+                <td t-out="l.product_id.name"/>
+                <td class="text-end" t-out="int(l.product_uom_qty)"/>
+                <td class="text-end" t-out="l.price_subtotal" t-options="{'widget': 'monetary', 'display_currency': l.currency_id}"/>
+                <td class="text-end" t-out="l.marketplace_commission" t-options="{'widget': 'monetary', 'display_currency': l.currency_id}"/>
+                <td class="text-end"><strong t-out="l.supplier_net" t-options="{'widget': 'monetary', 'display_currency': l.currency_id}"/></td>
+                <td><span t-if="l.state == 'sale'" class="badge text-bg-success">Confirmée</span><span t-else="" class="badge text-bg-secondary">Annulée</span></td>
+              </tr>
+            </tbody>
+            <tfoot><tr><th colspan="6" class="text-end">Total net (commandes confirmées)</th>
+              <th class="text-end" t-out="total_net" t-options="{'widget': 'monetary', 'display_currency': currency}"/><th/></tr></tfoot>
+          </table>
+        </div>
+      </div>
+    </t>
+  </template>
+</odoo>

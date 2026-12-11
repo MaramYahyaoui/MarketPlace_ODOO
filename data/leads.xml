@@ -1,0 +1,1086 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+  <record id="tag_chatbot" model="crm.tag"><field name="name">Chatbot</field></record>
+  <record id="tag_supplier_application" model="crm.tag"><field name="name">Candidature fournisseur</field></record>
+  <record id="tag_site_lead" model="crm.tag"><field name="name">Site e-commerce</field></record>
+  <record id="lead_1" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_92"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_2" model="crm.lead">
+    <field name="name">Équipement bureau entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_139"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_3" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_179"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_4" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_153"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_5" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_164"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_6" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_124"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_7" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_23"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_8" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_106"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_9" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_3"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_10" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_74"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_11" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_126"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_12" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_197"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_13" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_60"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_14" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_106"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_15" model="crm.lead">
+    <field name="name">Équipement bureau entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_64"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_16" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_97"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_17" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_109"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_18" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_196"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_19" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_167"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_20" model="crm.lead">
+    <field name="name">Équipement bureau entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_49"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_21" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_75"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_22" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_116"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_23" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_83"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_24" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_137"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_25" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_73"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_26" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_113"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_27" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_24"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_28" model="crm.lead">
+    <field name="name">Équipement bureau entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_56"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_29" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_128"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_30" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_9"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_31" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_193"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_32" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_199"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_33" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_121"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_34" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_65"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_35" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_197"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_36" model="crm.lead">
+    <field name="name">Équipement bureau entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_198"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_37" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_9"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_38" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_198"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_39" model="crm.lead">
+    <field name="name">Équipement bureau entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_100"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_40" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_41"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_41" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_141"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_42" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_124"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_43" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_93"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_44" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_61"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_45" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_4"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_46" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_31"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_47" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_11"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_48" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_153"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_49" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_23"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_50" model="crm.lead">
+    <field name="name">Équipement bureau entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_24"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_51" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_161"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_52" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_166"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_53" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_125"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_54" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_166"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_55" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_50"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_56" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_186"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_57" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_125"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_58" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_76"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_59" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_146"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_60" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_188"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_61" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_154"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_62" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_136"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_63" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_68"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_64" model="crm.lead">
+    <field name="name">Équipement bureau entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_1"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_65" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_48"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_66" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_159"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_67" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_17"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_68" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_135"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_69" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_142"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_70" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_105"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_71" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_25"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_72" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_34"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_73" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_28"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_74" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_9"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_75" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_126"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_76" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_94"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_77" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_54"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_78" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_21"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_79" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_143"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_80" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_95"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_81" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_158"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_82" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_19"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_83" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_133"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_84" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_60"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_85" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_50"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_86" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_161"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_87" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_28"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_88" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_118"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_89" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_43"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_90" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_87"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_91" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_154"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_92" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_141"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_93" model="crm.lead">
+    <field name="name">Équipement bureau entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_196"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_94" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_186"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_95" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_140"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_96" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_141"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_97" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_116"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_98" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_186"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_99" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_5"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_100" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_2"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_101" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_81"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_102" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_131"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_103" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_10"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_104" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_36"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_105" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_64"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_106" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_77"/>
+    <field name="expected_revenue">300.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_107" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_56"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_108" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_84"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_109" model="crm.lead">
+    <field name="name">Équipement bureau entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_177"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_110" model="crm.lead">
+    <field name="name">Demande de partenariat</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_165"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_111" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_148"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_112" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_15"/>
+    <field name="expected_revenue">1500.0</field>
+    <field name="priority">2</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_113" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_112"/>
+    <field name="expected_revenue">3000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_114" model="crm.lead">
+    <field name="name">Renseignement livraison export</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_198"/>
+    <field name="expected_revenue">800.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_115" model="crm.lead">
+    <field name="name">Cadeaux d'entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_200"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_116" model="crm.lead">
+    <field name="name">Demande de devis laptops</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_79"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_117" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_139"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_118" model="crm.lead">
+    <field name="name">Intéressé par smartphones</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_129"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">1</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_119" model="crm.lead">
+    <field name="name">Commande en gros accessoires</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_13"/>
+    <field name="expected_revenue">12000.0</field>
+    <field name="priority">3</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+  <record id="lead_120" model="crm.lead">
+    <field name="name">Équipement bureau entreprise</field>
+    <field name="type">opportunity</field>
+    <field name="partner_id" ref="partner_193"/>
+    <field name="expected_revenue">6000.0</field>
+    <field name="priority">0</field>
+    <field name="description">Lead généré par le site e-commerce.</field>
+    <field name="tag_ids" eval="[(6, 0, [ref('tag_site_lead')])]"/>
+  </record>
+</odoo>

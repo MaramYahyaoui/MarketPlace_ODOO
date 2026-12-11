@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <menuitem id="menu_marketplace_root" name="Marketplace" sequence="5"
+            web_icon="second_hand_marketplace,static/description/icon.png"
+            groups="second_hand_marketplace.group_marketplace_admin"/>
+
+  <menuitem id="menu_marketplace_pending" name="Annonces à valider" parent="menu_marketplace_root"
+            action="action_marketplace_products_pending" sequence="10"/>
+  <menuitem id="menu_marketplace_products" name="Toutes les annonces" parent="menu_marketplace_root"
+            action="action_marketplace_products_all" sequence="20"/>
+  <menuitem id="menu_marketplace_suppliers" name="Fournisseurs" parent="menu_marketplace_root"
+            action="action_marketplace_suppliers" sequence="30"/>
+  <menuitem id="menu_marketplace_orders" name="Commandes" parent="menu_marketplace_root"
+            action="sale.action_orders" sequence="40"/>
+  <menuitem id="menu_marketplace_sales" name="Ventes par fournisseur" parent="menu_marketplace_root"
+            action="action_marketplace_sales" sequence="50"/>
+  <menuitem id="menu_marketplace_leads" name="Prospects et opportunités" parent="menu_marketplace_root"
+            action="crm.crm_lead_action_pipeline" sequence="60"/>
+  <menuitem id="menu_marketplace_chat" name="Conversations chatbot" parent="menu_marketplace_root"
+            action="action_marketplace_chat_log" sequence="70"/>
+</odoo>

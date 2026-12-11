@@ -1,0 +1,2003 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+  <record id="partner_1" model="res.partner">
+    <field name="name">Hichem Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">hichem.jebali1@example.com</field>
+    <field name="phone">+216 95614226</field>
+    <field name="street">32 Rue Habib Bourguiba</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_2" model="res.partner">
+    <field name="name">Karim Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">karim.jebali2@example.com</field>
+    <field name="phone">+216 28078673</field>
+    <field name="street">5 Rue de la Liberté</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_3" model="res.partner">
+    <field name="name">Ali Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">ali.hamdi3@example.com</field>
+    <field name="phone">+216 91445199</field>
+    <field name="street">72 Rue Habib Bourguiba</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_4" model="res.partner">
+    <field name="name">Marwen Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">marwen.bouzid4@example.com</field>
+    <field name="phone">+216 28536477</field>
+    <field name="street">76 Rue de Carthage</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_5" model="res.partner">
+    <field name="name">Emna Ben Ali</field>
+    <field name="company_type">person</field>
+    <field name="email">emna.benali5@example.com</field>
+    <field name="phone">+216 98090293</field>
+    <field name="street">44 Rue de Carthage</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_6" model="res.partner">
+    <field name="name">Karim Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">karim.hamdi6@example.com</field>
+    <field name="phone">+216 22556017</field>
+    <field name="street">49 Rue de la Liberté</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_7" model="res.partner">
+    <field name="name">Salma Ben Salah</field>
+    <field name="company_type">person</field>
+    <field name="email">salma.bensalah7@example.com</field>
+    <field name="phone">+216 51728977</field>
+    <field name="street">94 Rue des Oliviers</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_8" model="res.partner">
+    <field name="name">Yasmine Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">yasmine.jebali8@example.com</field>
+    <field name="phone">+216 25918715</field>
+    <field name="street">81 Rue de la République</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_9" model="res.partner">
+    <field name="name">Houda Ben Salah</field>
+    <field name="company_type">person</field>
+    <field name="email">houda.bensalah9@example.com</field>
+    <field name="phone">+216 22166941</field>
+    <field name="street">6 Rue Habib Bourguiba</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_10" model="res.partner">
+    <field name="name">Ons Chaabane</field>
+    <field name="company_type">person</field>
+    <field name="email">ons.chaabane10@example.com</field>
+    <field name="phone">+216 22694522</field>
+    <field name="street">49 Rue de Carthage</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_11" model="res.partner">
+    <field name="name">Sonia Ben Salah</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.bensalah11@example.com</field>
+    <field name="phone">+216 56960453</field>
+    <field name="street">27 Rue de Carthage</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_12" model="res.partner">
+    <field name="name">Marwen Gharbi</field>
+    <field name="company_type">person</field>
+    <field name="email">marwen.gharbi12@example.com</field>
+    <field name="phone">+216 93871230</field>
+    <field name="street">69 Rue Habib Bourguiba</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_13" model="res.partner">
+    <field name="name">Sami Belhadj</field>
+    <field name="company_type">person</field>
+    <field name="email">sami.belhadj13@example.com</field>
+    <field name="phone">+216 54684531</field>
+    <field name="street">88 Rue de Carthage</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_14" model="res.partner">
+    <field name="name">Khaoula Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">khaoula.trabelsi14@example.com</field>
+    <field name="phone">+216 26292423</field>
+    <field name="street">52 Rue de Carthage</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_15" model="res.partner">
+    <field name="name">Ali Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">ali.hamdi15@example.com</field>
+    <field name="phone">+216 96279418</field>
+    <field name="street">28 Rue des Oliviers</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_16" model="res.partner">
+    <field name="name">Meriem Belhadj</field>
+    <field name="company_type">person</field>
+    <field name="email">meriem.belhadj16@example.com</field>
+    <field name="phone">+216 53342608</field>
+    <field name="street">32 Rue de la République</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_17" model="res.partner">
+    <field name="name">Yasmine Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">yasmine.sassi17@example.com</field>
+    <field name="phone">+216 57700828</field>
+    <field name="street">47 Rue Habib Bourguiba</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_18" model="res.partner">
+    <field name="name">Karim Ayari</field>
+    <field name="company_type">person</field>
+    <field name="email">karim.ayari18@example.com</field>
+    <field name="phone">+216 21790481</field>
+    <field name="street">15 Rue Habib Bourguiba</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_19" model="res.partner">
+    <field name="name">Hichem Bouazizi</field>
+    <field name="company_type">person</field>
+    <field name="email">hichem.bouazizi19@example.com</field>
+    <field name="phone">+216 92065818</field>
+    <field name="street">50 Rue des Oliviers</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_20" model="res.partner">
+    <field name="name">Leila Belhadj</field>
+    <field name="company_type">person</field>
+    <field name="email">leila.belhadj20@example.com</field>
+    <field name="phone">+216 51192619</field>
+    <field name="street">88 Rue de la Liberté</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_21" model="res.partner">
+    <field name="name">Slim Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">slim.bouzid21@example.com</field>
+    <field name="phone">+216 96707197</field>
+    <field name="street">15 Rue de Carthage</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_22" model="res.partner">
+    <field name="name">Amel Bouazizi</field>
+    <field name="company_type">person</field>
+    <field name="email">amel.bouazizi22@example.com</field>
+    <field name="phone">+216 25418934</field>
+    <field name="street">65 Rue Habib Bourguiba</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_23" model="res.partner">
+    <field name="name">Rania Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">rania.jebali23@example.com</field>
+    <field name="phone">+216 99517169</field>
+    <field name="street">78 Rue Habib Bourguiba</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_24" model="res.partner">
+    <field name="name">Karim Ben Salah</field>
+    <field name="company_type">person</field>
+    <field name="email">karim.bensalah24@example.com</field>
+    <field name="phone">+216 99897858</field>
+    <field name="street">1 Rue de la République</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_25" model="res.partner">
+    <field name="name">Fatma Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">fatma.karray25@example.com</field>
+    <field name="phone">+216 27089806</field>
+    <field name="street">40 Rue Habib Bourguiba</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_26" model="res.partner">
+    <field name="name">Ahmed Khemiri</field>
+    <field name="company_type">person</field>
+    <field name="email">ahmed.khemiri26@example.com</field>
+    <field name="phone">+216 22437026</field>
+    <field name="street">94 Rue des Oliviers</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_27" model="res.partner">
+    <field name="name">Khaoula Gharbi</field>
+    <field name="company_type">person</field>
+    <field name="email">khaoula.gharbi27@example.com</field>
+    <field name="phone">+216 23154051</field>
+    <field name="street">85 Rue des Oliviers</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_28" model="res.partner">
+    <field name="name">Yasmine Bouazizi</field>
+    <field name="company_type">person</field>
+    <field name="email">yasmine.bouazizi28@example.com</field>
+    <field name="phone">+216 98099076</field>
+    <field name="street">28 Rue de la République</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_29" model="res.partner">
+    <field name="name">Ons Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">ons.hamdi29@example.com</field>
+    <field name="phone">+216 57264956</field>
+    <field name="street">57 Rue de la République</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_30" model="res.partner">
+    <field name="name">Sonia Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.jebali30@example.com</field>
+    <field name="phone">+216 22074176</field>
+    <field name="street">44 Rue de la Liberté</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_31" model="res.partner">
+    <field name="name">Nour Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">nour.bouzid31@example.com</field>
+    <field name="phone">+216 94694634</field>
+    <field name="street">1 Rue de la Liberté</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_32" model="res.partner">
+    <field name="name">Marwen Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">marwen.trabelsi32@example.com</field>
+    <field name="phone">+216 21527021</field>
+    <field name="street">43 Rue de la Liberté</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_33" model="res.partner">
+    <field name="name">Rania Khemiri</field>
+    <field name="company_type">person</field>
+    <field name="email">rania.khemiri33@example.com</field>
+    <field name="phone">+216 99143903</field>
+    <field name="street">28 Rue de la République</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_34" model="res.partner">
+    <field name="name">Karim Ferchichi</field>
+    <field name="company_type">person</field>
+    <field name="email">karim.ferchichi34@example.com</field>
+    <field name="phone">+216 55076817</field>
+    <field name="street">61 Rue des Oliviers</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_35" model="res.partner">
+    <field name="name">Walid Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">walid.jebali35@example.com</field>
+    <field name="phone">+216 98231838</field>
+    <field name="street">46 Rue des Oliviers</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_36" model="res.partner">
+    <field name="name">Amel Belhadj</field>
+    <field name="company_type">person</field>
+    <field name="email">amel.belhadj36@example.com</field>
+    <field name="phone">+216 92651177</field>
+    <field name="street">8 Rue des Oliviers</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_37" model="res.partner">
+    <field name="name">Oussama Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">oussama.dridi37@example.com</field>
+    <field name="phone">+216 24214348</field>
+    <field name="street">25 Rue de la République</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_38" model="res.partner">
+    <field name="name">Sonia Mejri</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.mejri38@example.com</field>
+    <field name="phone">+216 25673212</field>
+    <field name="street">60 Rue Habib Bourguiba</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_39" model="res.partner">
+    <field name="name">Sarra Gharbi</field>
+    <field name="company_type">person</field>
+    <field name="email">sarra.gharbi39@example.com</field>
+    <field name="phone">+216 92642635</field>
+    <field name="street">7 Rue de la République</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_40" model="res.partner">
+    <field name="name">Khaoula Ben Ali</field>
+    <field name="company_type">person</field>
+    <field name="email">khaoula.benali40@example.com</field>
+    <field name="phone">+216 23790237</field>
+    <field name="street">53 Rue des Oliviers</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_41" model="res.partner">
+    <field name="name">Ines Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">ines.hamdi41@example.com</field>
+    <field name="phone">+216 23762152</field>
+    <field name="street">49 Rue de la Liberté</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_42" model="res.partner">
+    <field name="name">Meriem Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">meriem.sassi42@example.com</field>
+    <field name="phone">+216 58096887</field>
+    <field name="street">90 Rue de la République</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_43" model="res.partner">
+    <field name="name">Slim Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">slim.karray43@example.com</field>
+    <field name="phone">+216 25977931</field>
+    <field name="street">28 Rue de la Liberté</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_44" model="res.partner">
+    <field name="name">Nour Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">nour.bouzid44@example.com</field>
+    <field name="phone">+216 96261415</field>
+    <field name="street">8 Rue de la Liberté</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_45" model="res.partner">
+    <field name="name">Nour Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">nour.karray45@example.com</field>
+    <field name="phone">+216 93641282</field>
+    <field name="street">8 Rue de la République</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_46" model="res.partner">
+    <field name="name">Ali Bouazizi</field>
+    <field name="company_type">person</field>
+    <field name="email">ali.bouazizi46@example.com</field>
+    <field name="phone">+216 92140194</field>
+    <field name="street">87 Rue Habib Bourguiba</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_47" model="res.partner">
+    <field name="name">Meriem Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">meriem.jebali47@example.com</field>
+    <field name="phone">+216 21666754</field>
+    <field name="street">80 Rue de la Liberté</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_48" model="res.partner">
+    <field name="name">Amel Ferchichi</field>
+    <field name="company_type">person</field>
+    <field name="email">amel.ferchichi48@example.com</field>
+    <field name="phone">+216 96307805</field>
+    <field name="street">34 Rue Habib Bourguiba</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_49" model="res.partner">
+    <field name="name">Slim Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">slim.dridi49@example.com</field>
+    <field name="phone">+216 57640184</field>
+    <field name="street">17 Rue de Carthage</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_50" model="res.partner">
+    <field name="name">Sonia Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.dridi50@example.com</field>
+    <field name="phone">+216 28688755</field>
+    <field name="street">80 Rue de la République</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_51" model="res.partner">
+    <field name="name">Youssef Gharbi</field>
+    <field name="company_type">person</field>
+    <field name="email">youssef.gharbi51@example.com</field>
+    <field name="phone">+216 29487336</field>
+    <field name="street">34 Rue Habib Bourguiba</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_52" model="res.partner">
+    <field name="name">Mariem Ben Salah</field>
+    <field name="company_type">person</field>
+    <field name="email">mariem.bensalah52@example.com</field>
+    <field name="phone">+216 27199635</field>
+    <field name="street">37 Rue Habib Bourguiba</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_53" model="res.partner">
+    <field name="name">Sonia Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.bouzid53@example.com</field>
+    <field name="phone">+216 99874152</field>
+    <field name="street">2 Rue de la République</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_54" model="res.partner">
+    <field name="name">Nizar Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">nizar.jebali54@example.com</field>
+    <field name="phone">+216 52936571</field>
+    <field name="street">14 Rue de la République</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_55" model="res.partner">
+    <field name="name">Karim Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">karim.sassi55@example.com</field>
+    <field name="phone">+216 94533779</field>
+    <field name="street">92 Rue de Carthage</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_56" model="res.partner">
+    <field name="name">Walid Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">walid.sassi56@example.com</field>
+    <field name="phone">+216 55213115</field>
+    <field name="street">7 Rue de la Liberté</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_57" model="res.partner">
+    <field name="name">Hichem Zouari</field>
+    <field name="company_type">person</field>
+    <field name="email">hichem.zouari57@example.com</field>
+    <field name="phone">+216 21059486</field>
+    <field name="street">43 Rue Habib Bourguiba</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_58" model="res.partner">
+    <field name="name">Hichem Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">hichem.sassi58@example.com</field>
+    <field name="phone">+216 98412769</field>
+    <field name="street">71 Rue des Oliviers</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_59" model="res.partner">
+    <field name="name">Yasmine Ben Ali</field>
+    <field name="company_type">person</field>
+    <field name="email">yasmine.benali59@example.com</field>
+    <field name="phone">+216 23500715</field>
+    <field name="street">70 Rue de la Liberté</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_60" model="res.partner">
+    <field name="name">Khaoula Ben Salah</field>
+    <field name="company_type">person</field>
+    <field name="email">khaoula.bensalah60@example.com</field>
+    <field name="phone">+216 93484601</field>
+    <field name="street">56 Rue Habib Bourguiba</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_61" model="res.partner">
+    <field name="name">Ahmed Chaabane</field>
+    <field name="company_type">person</field>
+    <field name="email">ahmed.chaabane61@example.com</field>
+    <field name="phone">+216 27003042</field>
+    <field name="street">27 Rue Habib Bourguiba</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_62" model="res.partner">
+    <field name="name">Slim Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">slim.jebali62@example.com</field>
+    <field name="phone">+216 97817881</field>
+    <field name="street">80 Rue Habib Bourguiba</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_63" model="res.partner">
+    <field name="name">Mariem Khemiri</field>
+    <field name="company_type">person</field>
+    <field name="email">mariem.khemiri63@example.com</field>
+    <field name="phone">+216 27917152</field>
+    <field name="street">4 Rue Habib Bourguiba</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_64" model="res.partner">
+    <field name="name">Oussama Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">oussama.dridi64@example.com</field>
+    <field name="phone">+216 95163555</field>
+    <field name="street">35 Rue Habib Bourguiba</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_65" model="res.partner">
+    <field name="name">Emna Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">emna.jebali65@example.com</field>
+    <field name="phone">+216 28896868</field>
+    <field name="street">29 Rue Habib Bourguiba</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_66" model="res.partner">
+    <field name="name">Khaoula Belhadj</field>
+    <field name="company_type">person</field>
+    <field name="email">khaoula.belhadj66@example.com</field>
+    <field name="phone">+216 54818418</field>
+    <field name="street">29 Rue de la Liberté</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_67" model="res.partner">
+    <field name="name">Slim Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">slim.hamdi67@example.com</field>
+    <field name="phone">+216 55674183</field>
+    <field name="street">9 Rue de Carthage</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_68" model="res.partner">
+    <field name="name">Salma Ayari</field>
+    <field name="company_type">person</field>
+    <field name="email">salma.ayari68@example.com</field>
+    <field name="phone">+216 99996207</field>
+    <field name="street">43 Rue de la Liberté</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_69" model="res.partner">
+    <field name="name">Youssef Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">youssef.sassi69@example.com</field>
+    <field name="phone">+216 95453786</field>
+    <field name="street">5 Rue de la Liberté</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_70" model="res.partner">
+    <field name="name">Leila Zouari</field>
+    <field name="company_type">person</field>
+    <field name="email">leila.zouari70@example.com</field>
+    <field name="phone">+216 96262632</field>
+    <field name="street">56 Rue de la République</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_71" model="res.partner">
+    <field name="name">Rania Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">rania.jebali71@example.com</field>
+    <field name="phone">+216 94188992</field>
+    <field name="street">33 Rue de la Liberté</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_72" model="res.partner">
+    <field name="name">Marwen Zouari</field>
+    <field name="company_type">person</field>
+    <field name="email">marwen.zouari72@example.com</field>
+    <field name="phone">+216 94305700</field>
+    <field name="street">47 Rue des Oliviers</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_73" model="res.partner">
+    <field name="name">Ali Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">ali.dridi73@example.com</field>
+    <field name="phone">+216 53090865</field>
+    <field name="street">93 Rue de Carthage</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_74" model="res.partner">
+    <field name="name">Rania Chaabane</field>
+    <field name="company_type">person</field>
+    <field name="email">rania.chaabane74@example.com</field>
+    <field name="phone">+216 57751158</field>
+    <field name="street">90 Rue de Carthage</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_75" model="res.partner">
+    <field name="name">Yasmine Mejri</field>
+    <field name="company_type">person</field>
+    <field name="email">yasmine.mejri75@example.com</field>
+    <field name="phone">+216 57361002</field>
+    <field name="street">87 Rue Habib Bourguiba</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_76" model="res.partner">
+    <field name="name">Leila Ferchichi</field>
+    <field name="company_type">person</field>
+    <field name="email">leila.ferchichi76@example.com</field>
+    <field name="phone">+216 51006810</field>
+    <field name="street">39 Rue de Carthage</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_77" model="res.partner">
+    <field name="name">Walid Zouari</field>
+    <field name="company_type">person</field>
+    <field name="email">walid.zouari77@example.com</field>
+    <field name="phone">+216 96406444</field>
+    <field name="street">60 Rue des Oliviers</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_78" model="res.partner">
+    <field name="name">Sonia Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.hamdi78@example.com</field>
+    <field name="phone">+216 53846949</field>
+    <field name="street">85 Rue de la Liberté</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_79" model="res.partner">
+    <field name="name">Nizar Ayari</field>
+    <field name="company_type">person</field>
+    <field name="email">nizar.ayari79@example.com</field>
+    <field name="phone">+216 52566777</field>
+    <field name="street">97 Rue Habib Bourguiba</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_80" model="res.partner">
+    <field name="name">Slim Chaabane</field>
+    <field name="company_type">person</field>
+    <field name="email">slim.chaabane80@example.com</field>
+    <field name="phone">+216 23472189</field>
+    <field name="street">4 Rue de la Liberté</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_81" model="res.partner">
+    <field name="name">Hamza Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">hamza.karray81@example.com</field>
+    <field name="phone">+216 28640615</field>
+    <field name="street">54 Rue de la République</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_82" model="res.partner">
+    <field name="name">Walid Mansouri</field>
+    <field name="company_type">person</field>
+    <field name="email">walid.mansouri82@example.com</field>
+    <field name="phone">+216 55093379</field>
+    <field name="street">19 Rue de la Liberté</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_83" model="res.partner">
+    <field name="name">Houda Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">houda.jebali83@example.com</field>
+    <field name="phone">+216 23950888</field>
+    <field name="street">90 Rue de la République</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_84" model="res.partner">
+    <field name="name">Sonia Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.trabelsi84@example.com</field>
+    <field name="phone">+216 23036059</field>
+    <field name="street">59 Rue Habib Bourguiba</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_85" model="res.partner">
+    <field name="name">Emna Belhadj</field>
+    <field name="company_type">person</field>
+    <field name="email">emna.belhadj85@example.com</field>
+    <field name="phone">+216 96323376</field>
+    <field name="street">97 Rue des Oliviers</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_86" model="res.partner">
+    <field name="name">Leila Ayari</field>
+    <field name="company_type">person</field>
+    <field name="email">leila.ayari86@example.com</field>
+    <field name="phone">+216 98481188</field>
+    <field name="street">21 Rue des Oliviers</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_87" model="res.partner">
+    <field name="name">Sonia Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.sassi87@example.com</field>
+    <field name="phone">+216 95652512</field>
+    <field name="street">99 Rue de la République</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_88" model="res.partner">
+    <field name="name">Ines Khemiri</field>
+    <field name="company_type">person</field>
+    <field name="email">ines.khemiri88@example.com</field>
+    <field name="phone">+216 52299954</field>
+    <field name="street">92 Rue de Carthage</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_89" model="res.partner">
+    <field name="name">Hamza Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">hamza.sassi89@example.com</field>
+    <field name="phone">+216 52351868</field>
+    <field name="street">18 Rue Habib Bourguiba</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_90" model="res.partner">
+    <field name="name">Hamza Mansouri</field>
+    <field name="company_type">person</field>
+    <field name="email">hamza.mansouri90@example.com</field>
+    <field name="phone">+216 94589533</field>
+    <field name="street">9 Rue des Oliviers</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_91" model="res.partner">
+    <field name="name">Amel Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">amel.dridi91@example.com</field>
+    <field name="phone">+216 57975534</field>
+    <field name="street">8 Rue Habib Bourguiba</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_92" model="res.partner">
+    <field name="name">Khaoula Zouari</field>
+    <field name="company_type">person</field>
+    <field name="email">khaoula.zouari92@example.com</field>
+    <field name="phone">+216 91327691</field>
+    <field name="street">98 Rue de la République</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_93" model="res.partner">
+    <field name="name">Meriem Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">meriem.karray93@example.com</field>
+    <field name="phone">+216 56009888</field>
+    <field name="street">97 Rue des Oliviers</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_94" model="res.partner">
+    <field name="name">Sarra Zouari</field>
+    <field name="company_type">person</field>
+    <field name="email">sarra.zouari94@example.com</field>
+    <field name="phone">+216 94700025</field>
+    <field name="street">63 Rue Habib Bourguiba</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_95" model="res.partner">
+    <field name="name">Amine Zouari</field>
+    <field name="company_type">person</field>
+    <field name="email">amine.zouari95@example.com</field>
+    <field name="phone">+216 27523941</field>
+    <field name="street">44 Rue des Oliviers</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_96" model="res.partner">
+    <field name="name">Oussama Bouazizi</field>
+    <field name="company_type">person</field>
+    <field name="email">oussama.bouazizi96@example.com</field>
+    <field name="phone">+216 29961107</field>
+    <field name="street">4 Rue des Oliviers</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_97" model="res.partner">
+    <field name="name">Nour Ferchichi</field>
+    <field name="company_type">person</field>
+    <field name="email">nour.ferchichi97@example.com</field>
+    <field name="phone">+216 28190929</field>
+    <field name="street">18 Rue des Oliviers</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_98" model="res.partner">
+    <field name="name">Sami Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">sami.trabelsi98@example.com</field>
+    <field name="phone">+216 56492066</field>
+    <field name="street">28 Rue des Oliviers</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_99" model="res.partner">
+    <field name="name">Fatma Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">fatma.dridi99@example.com</field>
+    <field name="phone">+216 58072684</field>
+    <field name="street">33 Rue de la Liberté</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_100" model="res.partner">
+    <field name="name">Ines Ben Ali</field>
+    <field name="company_type">person</field>
+    <field name="email">ines.benali100@example.com</field>
+    <field name="phone">+216 26871360</field>
+    <field name="street">29 Rue de la Liberté</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_101" model="res.partner">
+    <field name="name">Ons Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">ons.trabelsi101@example.com</field>
+    <field name="phone">+216 24344717</field>
+    <field name="street">3 Rue de la République</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_102" model="res.partner">
+    <field name="name">Karim Khemiri</field>
+    <field name="company_type">person</field>
+    <field name="email">karim.khemiri102@example.com</field>
+    <field name="phone">+216 52919136</field>
+    <field name="street">73 Rue Habib Bourguiba</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_103" model="res.partner">
+    <field name="name">Sonia Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.sassi103@example.com</field>
+    <field name="phone">+216 22921542</field>
+    <field name="street">21 Rue de Carthage</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_104" model="res.partner">
+    <field name="name">Youssef Ferchichi</field>
+    <field name="company_type">person</field>
+    <field name="email">youssef.ferchichi104@example.com</field>
+    <field name="phone">+216 57296605</field>
+    <field name="street">51 Rue Habib Bourguiba</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_105" model="res.partner">
+    <field name="name">Ali Ferchichi</field>
+    <field name="company_type">person</field>
+    <field name="email">ali.ferchichi105@example.com</field>
+    <field name="phone">+216 26059717</field>
+    <field name="street">88 Rue de la République</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_106" model="res.partner">
+    <field name="name">Emna Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">emna.jebali106@example.com</field>
+    <field name="phone">+216 26825112</field>
+    <field name="street">69 Rue des Oliviers</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_107" model="res.partner">
+    <field name="name">Slim Ben Salah</field>
+    <field name="company_type">person</field>
+    <field name="email">slim.bensalah107@example.com</field>
+    <field name="phone">+216 96724909</field>
+    <field name="street">2 Rue des Oliviers</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_108" model="res.partner">
+    <field name="name">Khaoula Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">khaoula.karray108@example.com</field>
+    <field name="phone">+216 57076506</field>
+    <field name="street">82 Rue des Oliviers</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_109" model="res.partner">
+    <field name="name">Marwen Mejri</field>
+    <field name="company_type">person</field>
+    <field name="email">marwen.mejri109@example.com</field>
+    <field name="phone">+216 29753457</field>
+    <field name="street">84 Rue de Carthage</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_110" model="res.partner">
+    <field name="name">Leila Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">leila.bouzid110@example.com</field>
+    <field name="phone">+216 58307727</field>
+    <field name="street">94 Rue de la République</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_111" model="res.partner">
+    <field name="name">Amine Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">amine.dridi111@example.com</field>
+    <field name="phone">+216 25679639</field>
+    <field name="street">58 Rue Habib Bourguiba</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_112" model="res.partner">
+    <field name="name">Ons Belhadj</field>
+    <field name="company_type">person</field>
+    <field name="email">ons.belhadj112@example.com</field>
+    <field name="phone">+216 97358385</field>
+    <field name="street">44 Rue de la Liberté</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_113" model="res.partner">
+    <field name="name">Ines Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">ines.dridi113@example.com</field>
+    <field name="phone">+216 54558780</field>
+    <field name="street">46 Rue de Carthage</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_114" model="res.partner">
+    <field name="name">Fatma Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">fatma.sassi114@example.com</field>
+    <field name="phone">+216 95635017</field>
+    <field name="street">72 Rue de la Liberté</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_115" model="res.partner">
+    <field name="name">Rania Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">rania.hamdi115@example.com</field>
+    <field name="phone">+216 27818732</field>
+    <field name="street">63 Rue de la République</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_116" model="res.partner">
+    <field name="name">Ons Khemiri</field>
+    <field name="company_type">person</field>
+    <field name="email">ons.khemiri116@example.com</field>
+    <field name="phone">+216 99234615</field>
+    <field name="street">58 Rue de la Liberté</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_117" model="res.partner">
+    <field name="name">Ali Chaabane</field>
+    <field name="company_type">person</field>
+    <field name="email">ali.chaabane117@example.com</field>
+    <field name="phone">+216 55081983</field>
+    <field name="street">40 Rue de la République</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_118" model="res.partner">
+    <field name="name">Salma Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">salma.karray118@example.com</field>
+    <field name="phone">+216 96767292</field>
+    <field name="street">55 Rue de la République</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_119" model="res.partner">
+    <field name="name">Fatma Ben Salah</field>
+    <field name="company_type">person</field>
+    <field name="email">fatma.bensalah119@example.com</field>
+    <field name="phone">+216 56144280</field>
+    <field name="street">33 Rue Habib Bourguiba</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_120" model="res.partner">
+    <field name="name">Youssef Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">youssef.hamdi120@example.com</field>
+    <field name="phone">+216 29990305</field>
+    <field name="street">98 Rue Habib Bourguiba</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_121" model="res.partner">
+    <field name="name">Walid Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">walid.hamdi121@example.com</field>
+    <field name="phone">+216 59801946</field>
+    <field name="street">77 Rue de Carthage</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_122" model="res.partner">
+    <field name="name">Youssef Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">youssef.hamdi122@example.com</field>
+    <field name="phone">+216 27054579</field>
+    <field name="street">23 Rue de Carthage</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_123" model="res.partner">
+    <field name="name">Mohamed Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">mohamed.bouzid123@example.com</field>
+    <field name="phone">+216 51763626</field>
+    <field name="street">7 Rue de la République</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_124" model="res.partner">
+    <field name="name">Nizar Mejri</field>
+    <field name="company_type">person</field>
+    <field name="email">nizar.mejri124@example.com</field>
+    <field name="phone">+216 21205779</field>
+    <field name="street">74 Rue de Carthage</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_125" model="res.partner">
+    <field name="name">Ines Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">ines.karray125@example.com</field>
+    <field name="phone">+216 54093109</field>
+    <field name="street">7 Rue de Carthage</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_126" model="res.partner">
+    <field name="name">Sarra Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">sarra.karray126@example.com</field>
+    <field name="phone">+216 27722755</field>
+    <field name="street">63 Rue de la Liberté</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_127" model="res.partner">
+    <field name="name">Nour Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">nour.trabelsi127@example.com</field>
+    <field name="phone">+216 26097514</field>
+    <field name="street">11 Rue Habib Bourguiba</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_128" model="res.partner">
+    <field name="name">Youssef Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">youssef.bouzid128@example.com</field>
+    <field name="phone">+216 94786401</field>
+    <field name="street">67 Rue des Oliviers</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_129" model="res.partner">
+    <field name="name">Sonia Belhadj</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.belhadj129@example.com</field>
+    <field name="phone">+216 98194570</field>
+    <field name="street">40 Rue de la République</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_130" model="res.partner">
+    <field name="name">Leila Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">leila.trabelsi130@example.com</field>
+    <field name="phone">+216 92664863</field>
+    <field name="street">98 Rue Habib Bourguiba</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_131" model="res.partner">
+    <field name="name">Hichem Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">hichem.hamdi131@example.com</field>
+    <field name="phone">+216 92362099</field>
+    <field name="street">21 Rue Habib Bourguiba</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_132" model="res.partner">
+    <field name="name">Sami Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">sami.bouzid132@example.com</field>
+    <field name="phone">+216 21044891</field>
+    <field name="street">53 Rue des Oliviers</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_133" model="res.partner">
+    <field name="name">Marwen Nasri</field>
+    <field name="company_type">person</field>
+    <field name="email">marwen.nasri133@example.com</field>
+    <field name="phone">+216 51547605</field>
+    <field name="street">30 Rue de Carthage</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_134" model="res.partner">
+    <field name="name">Marwen Chaabane</field>
+    <field name="company_type">person</field>
+    <field name="email">marwen.chaabane134@example.com</field>
+    <field name="phone">+216 24916201</field>
+    <field name="street">34 Rue de la République</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_135" model="res.partner">
+    <field name="name">Slim Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">slim.hamdi135@example.com</field>
+    <field name="phone">+216 24771676</field>
+    <field name="street">83 Rue Habib Bourguiba</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_136" model="res.partner">
+    <field name="name">Mariem Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">mariem.sassi136@example.com</field>
+    <field name="phone">+216 22000560</field>
+    <field name="street">22 Rue de Carthage</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_137" model="res.partner">
+    <field name="name">Leila Ferchichi</field>
+    <field name="company_type">person</field>
+    <field name="email">leila.ferchichi137@example.com</field>
+    <field name="phone">+216 53086308</field>
+    <field name="street">60 Rue de Carthage</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_138" model="res.partner">
+    <field name="name">Marwen Mansouri</field>
+    <field name="company_type">person</field>
+    <field name="email">marwen.mansouri138@example.com</field>
+    <field name="phone">+216 99284509</field>
+    <field name="street">57 Rue de la Liberté</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_139" model="res.partner">
+    <field name="name">Leila Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">leila.trabelsi139@example.com</field>
+    <field name="phone">+216 96407658</field>
+    <field name="street">78 Rue de Carthage</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_140" model="res.partner">
+    <field name="name">Mohamed Gharbi</field>
+    <field name="company_type">person</field>
+    <field name="email">mohamed.gharbi140@example.com</field>
+    <field name="phone">+216 91348050</field>
+    <field name="street">98 Rue de Carthage</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_141" model="res.partner">
+    <field name="name">Nour Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">nour.trabelsi141@example.com</field>
+    <field name="phone">+216 59706768</field>
+    <field name="street">84 Rue des Oliviers</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_142" model="res.partner">
+    <field name="name">Mariem Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">mariem.sassi142@example.com</field>
+    <field name="phone">+216 98312936</field>
+    <field name="street">82 Rue des Oliviers</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_143" model="res.partner">
+    <field name="name">Ali Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">ali.karray143@example.com</field>
+    <field name="phone">+216 56591986</field>
+    <field name="street">42 Rue de la Liberté</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_144" model="res.partner">
+    <field name="name">Sarra Bouazizi</field>
+    <field name="company_type">person</field>
+    <field name="email">sarra.bouazizi144@example.com</field>
+    <field name="phone">+216 59312590</field>
+    <field name="street">37 Rue des Oliviers</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_145" model="res.partner">
+    <field name="name">Khaoula Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">khaoula.bouzid145@example.com</field>
+    <field name="phone">+216 52477398</field>
+    <field name="street">41 Rue de Carthage</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_146" model="res.partner">
+    <field name="name">Fatma Jebali</field>
+    <field name="company_type">person</field>
+    <field name="email">fatma.jebali146@example.com</field>
+    <field name="phone">+216 91019311</field>
+    <field name="street">85 Rue de la République</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_147" model="res.partner">
+    <field name="name">Sonia Zouari</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.zouari147@example.com</field>
+    <field name="phone">+216 29697969</field>
+    <field name="street">47 Rue de la République</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_148" model="res.partner">
+    <field name="name">Ons Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">ons.karray148@example.com</field>
+    <field name="phone">+216 24415140</field>
+    <field name="street">35 Rue de la République</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_149" model="res.partner">
+    <field name="name">Karim Chaabane</field>
+    <field name="company_type">person</field>
+    <field name="email">karim.chaabane149@example.com</field>
+    <field name="phone">+216 99132114</field>
+    <field name="street">16 Rue de la Liberté</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_150" model="res.partner">
+    <field name="name">Hichem Nasri</field>
+    <field name="company_type">person</field>
+    <field name="email">hichem.nasri150@example.com</field>
+    <field name="phone">+216 93657144</field>
+    <field name="street">40 Rue de la République</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_151" model="res.partner">
+    <field name="name">Mohamed Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">mohamed.bouzid151@example.com</field>
+    <field name="phone">+216 24769851</field>
+    <field name="street">15 Rue des Oliviers</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_152" model="res.partner">
+    <field name="name">Youssef Mejri</field>
+    <field name="company_type">person</field>
+    <field name="email">youssef.mejri152@example.com</field>
+    <field name="phone">+216 95896624</field>
+    <field name="street">66 Rue de Carthage</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_153" model="res.partner">
+    <field name="name">Amel Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">amel.karray153@example.com</field>
+    <field name="phone">+216 28663605</field>
+    <field name="street">71 Rue Habib Bourguiba</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_154" model="res.partner">
+    <field name="name">Meriem Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">meriem.hamdi154@example.com</field>
+    <field name="phone">+216 93290229</field>
+    <field name="street">9 Rue de Carthage</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_155" model="res.partner">
+    <field name="name">Ons Zouari</field>
+    <field name="company_type">person</field>
+    <field name="email">ons.zouari155@example.com</field>
+    <field name="phone">+216 95482413</field>
+    <field name="street">1 Rue de Carthage</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_156" model="res.partner">
+    <field name="name">Oussama Chaabane</field>
+    <field name="company_type">person</field>
+    <field name="email">oussama.chaabane156@example.com</field>
+    <field name="phone">+216 99214801</field>
+    <field name="street">20 Rue des Oliviers</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_157" model="res.partner">
+    <field name="name">Yasmine Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">yasmine.karray157@example.com</field>
+    <field name="phone">+216 57328534</field>
+    <field name="street">59 Rue de Carthage</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_158" model="res.partner">
+    <field name="name">Sarra Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">sarra.hamdi158@example.com</field>
+    <field name="phone">+216 97425184</field>
+    <field name="street">30 Rue des Oliviers</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_159" model="res.partner">
+    <field name="name">Ahmed Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">ahmed.dridi159@example.com</field>
+    <field name="phone">+216 97395997</field>
+    <field name="street">50 Rue Habib Bourguiba</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_160" model="res.partner">
+    <field name="name">Ines Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">ines.trabelsi160@example.com</field>
+    <field name="phone">+216 96569946</field>
+    <field name="street">13 Rue des Oliviers</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_161" model="res.partner">
+    <field name="name">Youssef Ayari</field>
+    <field name="company_type">person</field>
+    <field name="email">youssef.ayari161@example.com</field>
+    <field name="phone">+216 23418526</field>
+    <field name="street">53 Rue Habib Bourguiba</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_162" model="res.partner">
+    <field name="name">Ali Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">ali.karray162@example.com</field>
+    <field name="phone">+216 57668663</field>
+    <field name="street">84 Rue de la Liberté</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_163" model="res.partner">
+    <field name="name">Sarra Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">sarra.dridi163@example.com</field>
+    <field name="phone">+216 56312692</field>
+    <field name="street">81 Rue des Oliviers</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_164" model="res.partner">
+    <field name="name">Sarra Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">sarra.bouzid164@example.com</field>
+    <field name="phone">+216 92147909</field>
+    <field name="street">31 Rue de Carthage</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_165" model="res.partner">
+    <field name="name">Hamza Gharbi</field>
+    <field name="company_type">person</field>
+    <field name="email">hamza.gharbi165@example.com</field>
+    <field name="phone">+216 22686231</field>
+    <field name="street">57 Rue Habib Bourguiba</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_166" model="res.partner">
+    <field name="name">Marwen Chaabane</field>
+    <field name="company_type">person</field>
+    <field name="email">marwen.chaabane166@example.com</field>
+    <field name="phone">+216 26442103</field>
+    <field name="street">8 Rue de Carthage</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_167" model="res.partner">
+    <field name="name">Salma Ben Salah</field>
+    <field name="company_type">person</field>
+    <field name="email">salma.bensalah167@example.com</field>
+    <field name="phone">+216 25096953</field>
+    <field name="street">68 Rue des Oliviers</field>
+    <field name="city">Bizerte</field>
+    <field name="zip">7000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_168" model="res.partner">
+    <field name="name">Nour Bouazizi</field>
+    <field name="company_type">person</field>
+    <field name="email">nour.bouazizi168@example.com</field>
+    <field name="phone">+216 22324869</field>
+    <field name="street">79 Rue des Oliviers</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_169" model="res.partner">
+    <field name="name">Leila Khemiri</field>
+    <field name="company_type">person</field>
+    <field name="email">leila.khemiri169@example.com</field>
+    <field name="phone">+216 93401116</field>
+    <field name="street">30 Rue des Oliviers</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_170" model="res.partner">
+    <field name="name">Hichem Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">hichem.sassi170@example.com</field>
+    <field name="phone">+216 51157662</field>
+    <field name="street">60 Rue de Carthage</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_171" model="res.partner">
+    <field name="name">Slim Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">slim.bouzid171@example.com</field>
+    <field name="phone">+216 28410995</field>
+    <field name="street">45 Rue de la République</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_172" model="res.partner">
+    <field name="name">Nizar Zouari</field>
+    <field name="company_type">person</field>
+    <field name="email">nizar.zouari172@example.com</field>
+    <field name="phone">+216 56068760</field>
+    <field name="street">26 Rue des Oliviers</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_173" model="res.partner">
+    <field name="name">Sarra Karray</field>
+    <field name="company_type">person</field>
+    <field name="email">sarra.karray173@example.com</field>
+    <field name="phone">+216 27398231</field>
+    <field name="street">74 Rue de Carthage</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_174" model="res.partner">
+    <field name="name">Nour Chaabane</field>
+    <field name="company_type">person</field>
+    <field name="email">nour.chaabane174@example.com</field>
+    <field name="phone">+216 27640518</field>
+    <field name="street">36 Rue de la Liberté</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_175" model="res.partner">
+    <field name="name">Nour Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">nour.trabelsi175@example.com</field>
+    <field name="phone">+216 99333700</field>
+    <field name="street">37 Rue Habib Bourguiba</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_176" model="res.partner">
+    <field name="name">Leila Ben Salah</field>
+    <field name="company_type">person</field>
+    <field name="email">leila.bensalah176@example.com</field>
+    <field name="phone">+216 94189885</field>
+    <field name="street">80 Rue de Carthage</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_177" model="res.partner">
+    <field name="name">Slim Mejri</field>
+    <field name="company_type">person</field>
+    <field name="email">slim.mejri177@example.com</field>
+    <field name="phone">+216 91661401</field>
+    <field name="street">40 Rue des Oliviers</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_178" model="res.partner">
+    <field name="name">Ahmed Ferchichi</field>
+    <field name="company_type">person</field>
+    <field name="email">ahmed.ferchichi178@example.com</field>
+    <field name="phone">+216 93204724</field>
+    <field name="street">12 Rue de Carthage</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_179" model="res.partner">
+    <field name="name">Fatma Zouari</field>
+    <field name="company_type">person</field>
+    <field name="email">fatma.zouari179@example.com</field>
+    <field name="phone">+216 23217273</field>
+    <field name="street">70 Rue de Carthage</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_180" model="res.partner">
+    <field name="name">Rania Ayari</field>
+    <field name="company_type">person</field>
+    <field name="email">rania.ayari180@example.com</field>
+    <field name="phone">+216 25311242</field>
+    <field name="street">62 Rue de Carthage</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_181" model="res.partner">
+    <field name="name">Oussama Dridi</field>
+    <field name="company_type">person</field>
+    <field name="email">oussama.dridi181@example.com</field>
+    <field name="phone">+216 52263313</field>
+    <field name="street">19 Rue Habib Bourguiba</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_182" model="res.partner">
+    <field name="name">Sarra Mansouri</field>
+    <field name="company_type">person</field>
+    <field name="email">sarra.mansouri182@example.com</field>
+    <field name="phone">+216 52515030</field>
+    <field name="street">51 Rue de la Liberté</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_183" model="res.partner">
+    <field name="name">Amine Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">amine.bouzid183@example.com</field>
+    <field name="phone">+216 57183841</field>
+    <field name="street">87 Rue de Carthage</field>
+    <field name="city">Ariana</field>
+    <field name="zip">2080</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_184" model="res.partner">
+    <field name="name">Nour Mansouri</field>
+    <field name="company_type">person</field>
+    <field name="email">nour.mansouri184@example.com</field>
+    <field name="phone">+216 24922880</field>
+    <field name="street">61 Rue de la Liberté</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_185" model="res.partner">
+    <field name="name">Leila Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">leila.bouzid185@example.com</field>
+    <field name="phone">+216 94713925</field>
+    <field name="street">83 Rue de la Liberté</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_186" model="res.partner">
+    <field name="name">Hichem Belhadj</field>
+    <field name="company_type">person</field>
+    <field name="email">hichem.belhadj186@example.com</field>
+    <field name="phone">+216 97850067</field>
+    <field name="street">15 Rue Habib Bourguiba</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_187" model="res.partner">
+    <field name="name">Ahmed Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">ahmed.trabelsi187@example.com</field>
+    <field name="phone">+216 52948178</field>
+    <field name="street">13 Rue Habib Bourguiba</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_188" model="res.partner">
+    <field name="name">Houda Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">houda.bouzid188@example.com</field>
+    <field name="phone">+216 58610879</field>
+    <field name="street">48 Rue de la République</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_189" model="res.partner">
+    <field name="name">Amel Ferchichi</field>
+    <field name="company_type">person</field>
+    <field name="email">amel.ferchichi189@example.com</field>
+    <field name="phone">+216 52661307</field>
+    <field name="street">63 Rue de la République</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_190" model="res.partner">
+    <field name="name">Amel Sassi</field>
+    <field name="company_type">person</field>
+    <field name="email">amel.sassi190@example.com</field>
+    <field name="phone">+216 97216461</field>
+    <field name="street">28 Rue des Oliviers</field>
+    <field name="city">Tunis</field>
+    <field name="zip">1000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_191" model="res.partner">
+    <field name="name">Sonia Khemiri</field>
+    <field name="company_type">person</field>
+    <field name="email">sonia.khemiri191@example.com</field>
+    <field name="phone">+216 27162857</field>
+    <field name="street">70 Rue de Carthage</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_192" model="res.partner">
+    <field name="name">Ahmed Mansouri</field>
+    <field name="company_type">person</field>
+    <field name="email">ahmed.mansouri192@example.com</field>
+    <field name="phone">+216 23049499</field>
+    <field name="street">59 Rue de la Liberté</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_193" model="res.partner">
+    <field name="name">Slim Hamdi</field>
+    <field name="company_type">person</field>
+    <field name="email">slim.hamdi193@example.com</field>
+    <field name="phone">+216 21848566</field>
+    <field name="street">43 Rue Habib Bourguiba</field>
+    <field name="city">Kairouan</field>
+    <field name="zip">3100</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_194" model="res.partner">
+    <field name="name">Karim Ferchichi</field>
+    <field name="company_type">person</field>
+    <field name="email">karim.ferchichi194@example.com</field>
+    <field name="phone">+216 24475523</field>
+    <field name="street">76 Rue Habib Bourguiba</field>
+    <field name="city">Sousse</field>
+    <field name="zip">4000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_195" model="res.partner">
+    <field name="name">Khaoula Khemiri</field>
+    <field name="company_type">person</field>
+    <field name="email">khaoula.khemiri195@example.com</field>
+    <field name="phone">+216 21047572</field>
+    <field name="street">36 Rue Habib Bourguiba</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_196" model="res.partner">
+    <field name="name">Karim Bouzid</field>
+    <field name="company_type">person</field>
+    <field name="email">karim.bouzid196@example.com</field>
+    <field name="phone">+216 22844258</field>
+    <field name="street">85 Rue de la Liberté</field>
+    <field name="city">Sfax</field>
+    <field name="zip">3000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_197" model="res.partner">
+    <field name="name">Karim Ben Ali</field>
+    <field name="company_type">person</field>
+    <field name="email">karim.benali197@example.com</field>
+    <field name="phone">+216 26431983</field>
+    <field name="street">3 Rue Habib Bourguiba</field>
+    <field name="city">Nabeul</field>
+    <field name="zip">8000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_198" model="res.partner">
+    <field name="name">Amine Trabelsi</field>
+    <field name="company_type">person</field>
+    <field name="email">amine.trabelsi198@example.com</field>
+    <field name="phone">+216 98062546</field>
+    <field name="street">68 Rue de la Liberté</field>
+    <field name="city">Ben Arous</field>
+    <field name="zip">2013</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_199" model="res.partner">
+    <field name="name">Oussama Gharbi</field>
+    <field name="company_type">person</field>
+    <field name="email">oussama.gharbi199@example.com</field>
+    <field name="phone">+216 57074006</field>
+    <field name="street">66 Rue de la République</field>
+    <field name="city">Monastir</field>
+    <field name="zip">5000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+  <record id="partner_200" model="res.partner">
+    <field name="name">Youssef Belhadj</field>
+    <field name="company_type">person</field>
+    <field name="email">youssef.belhadj200@example.com</field>
+    <field name="phone">+216 21727544</field>
+    <field name="street">94 Rue de la République</field>
+    <field name="city">Gabès</field>
+    <field name="zip">6000</field>
+    <field name="country_id" ref="base.tn"/>
+  </record>
+</odoo>
